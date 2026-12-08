@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>輝達（NVIDIA）法務長 Tim Teter 2026/12/2 眾議院議員閉門質詢全文</title>
+
+<style>
+  :root {
+    --bg-page: #ffffff;
+    --text-main: #202124;
+    --text-muted: #4d5156;
+    --link-blue: #1a0dab;
+    --link-hover: #1558d6;
+    --border-light: #dadce0;
+    --toc-bg: #f8f9fa;
+    --sec-bg: #f1f3f4;
+    --meta-bg: #f8f9fa;
+    --blk-q: #fdf6f6;
+    --blk-a: #f4faf6;
+    --blk-spk: #f6f9fe;
+    --blk-stage: #f8f9fa;
+    --blk-plain: #ffffff;
+    --hl-yellow: #fef08a;
+    --hl-cyan: #bae6fd;
+    --hl-pink: #fbcfe8;
+    --hl-green: #bbf7d0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+  body {
+    font-family: Arial, "Noto Sans TC", sans-serif;
+    font-size: 14px;
+    line-height: 1.18;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 10px 14px 48px 14px;
+  }
+  #toc {
+    background: var(--toc-bg);
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    line-height: 1.18;
+  }
+  #toc h2 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #202124;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 4px;
+    line-height: 1.2;
+  }
+  #toc ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 3px 12px;
+  }
+  #toc li a {
+    text-decoration: none;
+    color: var(--link-blue);
+    font-size: 14px;
+    line-height: 1.18;
+    display: block;
+    padding: 2px 5px;
+    border-radius: 4px;
+  }
+  #toc li a:hover {
+    background: #e8f0fe;
+    color: var(--link-hover);
+    text-decoration: underline;
+  }
+  .legend {
+    font-size: 13px;
+    line-height: 1.2;
+    margin-top: 6px;
+    padding-top: 5px;
+    border-top: 1px dashed var(--border-light);
+    color: var(--text-muted);
+  }
+  .hl-y { background-color: var(--hl-yellow); padding: 0 2px; border-radius: 2px; font-weight: 600; }
+  .hl-c { background-color: var(--hl-cyan); padding: 0 2px; border-radius: 2px; font-weight: 600; }
+  .hl-p { background-color: var(--hl-pink); padding: 0 2px; border-radius: 2px; font-weight: 600; }
+  .hl-g { background-color: var(--hl-green); padding: 0 2px; border-radius: 2px; font-weight: 600; }
+  .txt-red { color: #b31412; font-weight: 700; }
+  .txt-blue { color: #1a0dab; font-weight: 700; }
+
+  section {
+    margin-bottom: 10px;
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    padding: 6px 8px;
+    background: #ffffff;
+  }
+  h3.sec-title {
+    font-size: 16px;
+    font-weight: 600;
+    background: var(--sec-bg);
+    padding: 4px 8px;
+    margin-bottom: 5px;
+    border-left: 4px solid #1a73e8;
+    border-radius: 3px;
+    color: #202124;
+    line-height: 1.2;
+  }
+  .meta-box {
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+    padding: 5px 8px;
+    margin-bottom: 5px;
+    background: var(--meta-bg);
+    line-height: 1.18;
+    font-size: 14px;
+  }
+  .meta-box p {
+    margin-bottom: 2px;
+    line-height: 1.18;
+  }
+  .meta-box p:last-child {
+    margin-bottom: 0;
+  }
+  p.block-card {
+    margin-bottom: 3px;
+    padding: 3px 7px;
+    border-radius: 4px;
+    border: 1px solid #e8eaed;
+    line-height: 1.18;
+    font-size: 14px;
+    text-align: left;
+  }
+  p.block-card:last-child {
+    margin-bottom: 0;
+  }
+  p.block-q {
+    background-color: var(--blk-q);
+    border-left: 3px solid #c5221f;
+  }
+  p.block-a {
+    background-color: var(--blk-a);
+    border-left: 3px solid #137333;
+  }
+  p.block-spk {
+    background-color: var(--blk-spk);
+    border-left: 3px solid #1a73e8;
+  }
+  p.block-stage {
+    background-color: var(--blk-stage);
+    border-left: 3px solid #70757a;
+    font-style: italic;
+    color: var(--text-muted);
+  }
+  p.block-plain {
+    background-color: var(--blk-plain);
+  }
+  .speaker {
+    font-weight: 700;
+    color: #174ea6;
+  }
+  .qa-q {
+    font-weight: 700;
+    color: #a50e0e;
+  }
+  .qa-a {
+    font-weight: 700;
+    color: #0d652d;
+  }
+  .back-to-top {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    background-color: #1a73e8;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.15;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+    z-index: 9999;
+  }
+  .back-to-top:hover {
+    background-color: #1557b0;
+  }
+</style></head>
+<body>
+<div id="toc">
+<h2>📑 目錄 (Table of Contents) — 輝達（NVIDIA）法務長 Tim Teter 2026/12/2 眾議院議員閉門質詢全文</h2>
+<ul>
+<li><a href="#sec-cover">01. 聽證基本資訊與出席名單</a></li>
+<li><a href="#sec-preamble">02. 開場宣誓與程序規則說明</a></li>
+<li><a href="#sec-r1-maj">03. 第一輪質詢（多數黨）：出口管制架構與 Megaspeed 調查</a></li>
+<li><a href="#sec-r1-min">04. 第一輪質詢（少數黨）：合規組織、白宮指示與高層接觸</a></li>
+<li><a href="#sec-r2-maj">05. 第二輪質詢（多數黨）：對中風險、反情報與 H200 談判</a></li>
+<li><a href="#sec-r2-min">06. 第二輪質詢（少數黨）：白宮信函、H200 條款與華為/浪潮關聯</a></li>
+<li><a href="#sec-r3-maj">07. 第三輪質詢（多數黨）：Megaspeed 實地查核、黃仁勳關係與供應鏈</a></li>
+<li><a href="#sec-r3-min">08. 第三輪質詢（少數黨）：黃仁勳復職、白宮宴會廳捐款與 H20/H200 抽成爭議</a></li>
+<li><a href="#sec-r4-maj">09. 第四輪質詢（多數黨 30分鐘）：Mellanox 併購保密條款與 Alice Huang 企業網</a></li>
+<li><a href="#sec-r4-min">10. 第四輪質詢（少數黨 30分鐘）：H200 許可審查、Supermicro 案與北京行會面</a></li>
+</ul>
+<div class="legend">
+<strong>標記圖例：</strong>
+<span class="hl-y">核心事實與關鍵證詞</span> |
+    <span class="hl-c">時間點 / 金額 / 數據</span> |
+    <span class="hl-p">涉案實體 / 關鍵人物 / 敏感關聯</span> |
+    <span class="hl-g">法規 / 政府機構 / 合規機制</span>
+</div>
+</div>
+<!-- SECTION 1: COVER & APPEARANCES (PAGES 1-4) -->
+<section id="sec-cover">
+<h3 class="sec-title">01. 聽證基本資訊與出席名單</h3>
+<div class="meta-box">
+<p> <strong>外交委員會</strong>，聯席<strong>美國與中國共產黨戰略競爭特別委員會</strong>，美國聯邦眾議院，華盛頓特區。</p>
+<p><strong>受訪談話對象：</strong> <span class="hl-p">TIMOTHY TETER</span></p>
+<p><strong>日期與地點：</strong> <span class="hl-c">2026年12月2日（星期三）</span>，華盛頓特區。上述事項之訪談於<span class="hl-c">雷伯恩眾議院辦公大樓 2172 室</span>舉行，於<span class="hl-c">上午 9:05</span> 開始。</p>
+<p><strong>出席議員：</strong> <span class="hl-p">Mast 眾議員、Moolenaar 眾議員、Meeks 眾議員及 Khanna 眾議員</span>。</p>
+</div>
+<div class="meta-box">
+<p> <strong>與會人員：</strong></p>
+<p><strong>代表 外交委員會：</strong> 專業幕僚；資深專業幕僚；助理法律顧問；助理法律顧問；總法律顧問；資深法律顧問、少數黨監督與調查主任；少數黨幕僚長；少數黨資深專業幕僚；少數黨副主任法律顧問。</p>
+<p> <strong>代表 美國與中國共產黨戰略競爭特別委員會：</strong> 少數黨副主任幕僚長兼首席法律顧問；少數黨國家安全顧問；少數黨幕僚長。</p>
+<p><strong>代表 司法委員會：</strong> 總法律顧問；監督首席法律顧問；少數黨首席法律顧問兼資深顧問。</p>
+<p><strong>代表 少數黨領袖 HAKEEM JEFFRIES：</strong> 總法律顧問。</p>
+<p> <strong>代表 NVIDIA：</strong> <span class="hl-p">KEVIN M. DOWNEY</span>（WILLIAMS &amp; CONNOLLY LLP，680 Maine Avenue SW，華盛頓特區 20024）；<span class="hl-p">MORGAN HURST</span>、<span class="hl-p">BRIAN D. SMITH</span>（COVINGTON &amp; BURLING LLP，One CityCenter，850 Tenth Street NW，華盛頓特區 20001-4956）。</p>
+<p><strong>代表 TIM TETER：</strong> <span class="hl-p">AMY JEFFRESS</span>（HECKER FINK LLP，1050 K Street NW，1040 室，華盛頓特區 20001）。</p>
+</div>
+</section>
+<!-- SECTION 2: PREAMBLE & OATH (PAGES 5-10) -->
+<section id="sec-preamble">
+<h3 class="sec-title">02. 開場宣誓與程序規則說明</h3>
+<p class="block-card block-spk"> <span class="speaker">Mast 主席.</span> 請維持秩序。起立。與我一同宣誓效忠。</p>
+<p class="block-card block-spk"><span class="speaker">全體.</span> 我謹宣誓效忠美利堅合眾國國旗，以及其所代表之共和國；邦國一體，上帝護佑，不可分割，自由與正義普及全民。我們將從開場說明開始。沒錯吧？</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 是的。是的。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 讓兩個房間的所有幕僚都到這裡來聽這段開場說明，這樣每個人都清楚自己的職責類型。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 我們就開始吧。這是對 Tim Teter 先生的逐字筆錄訪談。外交委員會與美國與中國共產黨戰略競爭特別委員會肩負著透過（其中包括）<span class="hl-g">美國軍民兩用出口管制制度</span>來確保美國國家安全的職責。鑑於近期有關<span class="hl-y">輝達（Nvidia）繪圖處理器（GPU）可能未經許可轉運至中華人民共和國</span>的新聞，以及<span class="hl-p">黃仁勳（Jensen Huang）先生與前 Megaspeed International 執行長 Alice Huang 女士之間的密切私人關係</span>，各委員會正在進行監督，以為潛在的立法改革提供依據。為推進各委員會的監督與立法改革，主席們請求對 Teter 先生進行逐字筆錄訪談。請證人為紀錄陳述您的姓名？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> Timothy Teter。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 我們鼓勵在委員會作證的證人若願意可隨時與律師諮詢，據我了解，您今天是與律師一同出席的。是否如此？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的，沒錯。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 請律師為紀錄陳述您的姓名？</p>
+<p class="block-card block-spk"> <span class="speaker">Smith 先生.</span> Covington &amp; Burling 的 Brian Smith，代表該公司。</p>
+<p class="block-card block-spk"><span class="speaker">Downey 先生.</span> Williams &amp; Connolly 的 Kevin Downey，代表該公司。</p>
+<p class="block-card block-spk"><span class="speaker">Jeffress 女士.</span> Hecker Fink 的 Amy Jeffress，代表 Teter 先生。</p>
+<p class="block-card block-spk"><span class="speaker">Hurst 女士.</span> Covington &amp; Burling 的 Morgan Hurst，代表該公司。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 代表兩個委員會，我要感謝您今天出席回答我們的問題。我知道兩位主席與少數黨首席議員也都感謝您自願出席的意願。我的名字是 [已塗銷]，我是 Mast 主席幕僚團隊的成員。現在我請在座的各委員會其他人員也做自我介紹。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 外交委員會，Brian Mast 主席。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> Brian Mast，眾議院外交委員會主席。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> John Moolenaar，中國共產黨戰略競爭特別委員會主席。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> [已塗銷]，Moolenaar 主席幕僚團隊。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> [已塗銷]，Moolenaar 主席幕僚團隊。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 我現在說明今天訪談將遵循的基本規則與指引。我們的提問將分輪進行。<span class="hl-c">多數黨先提問一小時，然後少數黨若選擇提問，將有相同時間的機會。我們將如此交替進行，直到第三輪少數黨一小時結束。屆時，多數黨將提問半小時，然後少數黨若選擇提問，將有相同時間的機會。</span>我們將以半小時為單位交替進行，直到沒有更多問題為止，訪談即告結束。通常我們會在每小時結束時短暫休息，但若您想在除此之外休息，請隨時告知。如您所見，有正式法庭速記員記錄我們所說的一切以製作書面紀錄，因此請您對所有問題給予口頭回應。您了解嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我了解。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 為了讓法庭速記員能記下清楚的紀錄，在任何特定一小時內，我們會盡量把向您提問的人數限制在輪到發言的那些幕僚與議員。請盡量清楚說話，以便法庭速記員能聽懂，也讓桌尾的人員能聽見。在可行範圍內，大家彼此不要重疊說話或打斷彼此，這適用於今天訪談在場的每一個人。如果您誠實地不知道某個問題的答案或記不得，最好不要猜測。請提供您最好的回憶；如果您是從別人那裡得知該資訊，也可以告訴我們，只要說明您是如何得知該資訊的即可。如果您有不知道或記不得的事情，就直接說明，並請在您所知的範圍內告知我們，誰可能能提供更完整的答案。您也應該了解，依法律規定，您必須如實回答國會的問題。您了解這一點嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我了解。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 這也適用於國會幕僚在訪談中提出的問題。您了解嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我了解。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 明知而提供虛假證詞的證人，可能依<span class="hl-g">美國法典第 18 編第 1001 條</span>因作出虛假陳述而面臨刑事起訴。您了解嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我了解。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 您是否有任何理由無法對今天的問題提供真實答案？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我想沒有。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 那是「沒有」嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 那是——是的。沒有。據我所知沒有任何理由。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 在宣誓下明知而提供虛假證詞的證人，可能依<span class="hl-g">美國法典第 18 編第 1621 條</span>因偽證罪而面臨刑事起訴。例如，這包括在實際上記得的情況下卻聲稱不記得或想不起來。您了解嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我了解。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 此外，您不得說半真半假的話，也不得隱瞞使您的陳述準確所必需的資訊。您必須提供使您的回應真實所需的全部資訊。故意不揭露資訊可構成虛假陳述。您了解嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我了解。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 您是否有任何理由無法對今天的問題提供真實答案？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 沒有。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 《聯邦證據規則》、《刑事訴訟規則》與《民事訴訟規則》不適用於今天的訪談。正如委員會幕僚與貴方律師所討論的，除維護特權外，證人律師不得指示證人拒絕回答問題。眾議院承認基於憲法的特權，而不必然承認源自普通法的特權。如有必要，我們將暫停計時並脫離紀錄，以處理任何有爭議的特權主張。最後，我向今天在場的議員與幕僚提醒，我們今天討論的內容在訪談結束前應保持機密。我們請各位在訪談結束前，不要向外部人士談論、發文或以其他方式交流本次訪談的具體內容。基於此原因，我們今天使用的標記證物將留存於法庭速記員處，以便納入正式逐字稿，而這些證物的任何複本將在我們結束時歸還給我們。我也想提醒在場所有人，依據委員會與證人同意的程序，訪談開始後訪談室內禁止錄影或錄音，亦禁止拍照。我稍微停頓一下，讓在場每位議員確認他們代表本人及在場幕僚了解並同意這些程序。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我代表本人及我的幕僚確認。Brian Mast。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 我本人及我的幕僚。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 正如與證人律師討論的，在公開發布逐字稿之前，委員會將給予證人及其律師合理時間審閱逐字稿以提出勘誤或塗銷請求。邀請證人提交紀錄函件說明主張的勘誤，委員會也同意在防止 legitimately 敏感機密資訊外洩的必要範圍內，考量合理的塗銷請求。在開始第一輪提問前，我們將給予少數黨、證人及證人律師提供初步說明的機會。不過，我了解 Teter 先生不希望發表任何開場陳述。</p>
+<p class="block-card block-spk"><span class="speaker">Smith 先生.</span> 正確。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 少數黨，有任何初步說明嗎？沒有。好。我這邊沒其他事項了。現在由法庭速記員為證人監誓，隨後我們將開始第一小時的提問。</p>
+<p class="block-card block-spk"><span class="speaker">速記員.</span> 請舉起您的右手。在偽證罰則下，您是否莊嚴宣告並證實，您即將提供的證詞將是事實、全部事實，且除事實外別無其他？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我宣誓。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 可以開始了嗎？</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 是的。<span class="hl-c">現在時鐘顯示 9:12。</span>我們開始第一小時的提問。</p>
+</section>
+<!-- SECTION 3: ROUND 1 MAJORITY (PAGES 10-35) -->
+<section id="sec-r1-maj">
+<h3 class="sec-title">03. 第一輪質詢（多數黨）：出口管制架構與 Megaspeed 調查</h3>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 再次歡迎。謝謝您前來。我想您可以預期，根據我們昨天聽到的內容，今天會有許多問題。我就從其中一個問題開始。昨天我們從黃先生那裡得知的一件事是，他說您負有管理責任。我想正確引用他的話，他說您對 <span class="hl-y">Nvidia 的出口管制合規負有「最終責任」</span>。我相信我引述得準確，等逐字稿出來紀錄會顯示。您會說這項說法準確嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我會用稍微不同的方式來描述這件事。</span></p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 請說明。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我會說出口管制合規是一項團隊與全公司共同努力的工作。全球貿易合規團隊隸屬於我，我對它負有監督職責。</span>出口管制合規，正如我稍早提到的，是一項團隊合作；舉例來說，全球外勤營運團隊在審查潛在客戶與交易是否存在潛在出口管制疑慮時，往往會積極參與。我想這個流程中的幾乎每個人都有參與。但確實全球貿易合規團隊在法務部門之下，而我對它有監督權。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 您可以幫我們再細分一下嗎？比方說，好，有一個東南亞團隊，或者有一個拉丁美洲團隊，或者其他什麼團隊，以及這些架構底下人員的姓名？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 這取決於我們看的是哪個架構、哪個組織。如果我們看的是全球外勤營運（worldwide field ops），也就是客戶、合作夥伴或潛在客戶如何被納入（onboarded）的管道，負責全球——</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我不想——只是——我在 Nvidia 的架構中不認識全球外勤營運。或許也順便幫我解釋一下那個。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 喔。好。沒問題。所以<span class="hl-g">全球外勤營運</span>是由 <span class="hl-p">Jay Puri</span> 運作的組織，或者是曾由 Jay Puri 運作。他是第 16 條高管。現在是由 <span class="hl-p">Nick Parker</span> 運作。該組織負責發掘、培養、納入我們所謂的 <span class="hl-g">NPN，即 Nvidia 合作夥伴網路（Nvidia Partner Network）的一部分</span>。因此他們會尋找潛在合作夥伴，並做出結論說，是的，這是一家符合與 Nvidia 建立關聯並成為潛在客戶資格的公司或實體。然後，在東南亞地區，我相信 <span class="hl-p">Raymond Teh</span> 向 Jay 匯報並負責該區域。接著，<span class="hl-g">全球貿易合規團隊</span>在聖塔克拉拉運作，它當時有一些人——現在在全國各地分散有大約 <span class="hl-c">53、55 名員工</span>。</p>
+<p class="stage-dir block-card block-stage">由 [多數黨法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 2023 年時那些架構就已經存在了嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。沒錯。全球外勤營運團隊，若我們思考如何納入新的 NPN，它會物色一個 NPN，進行自己的審查——應該說是 NPN 候選人——進行自己的審查以得出結論，是的，這是我們想推進的對象。然後他們會向全球貿易合規團隊提出該機會。全球貿易合規團隊會評估該潛在 NPN 是否具備資格、依出口規定能否接收 GPU。他們也可能向區域法律顧問諮詢。流程就是這樣運作的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 最終拍板核准新客戶的是誰？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 所以最終發生的情況是，第一步，全球外勤營運會把潛在客戶引進來。他們接著會——我不知道全球外勤營運確切是誰會做決定說這可以推進。然後他們會向全球貿易合規團隊提出。當時 <span class="hl-c">2023 年</span>的全球貿易合規團隊應該是由 <span class="hl-p">Amy Papendorf</span> 帶領，並有 <span class="hl-p">Mike Lutz</span>（他是出口管制工作的資深老將）及其他人的協助。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Amy 向您匯報嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的，Amy 向我匯報。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您對您剛描述的系統所產出的提案與核准有掌握或能看到嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 如果她有問題、疑慮，想要後續追蹤或回饋，那麼，是的，她可以向我詢問任何事。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我不是想淡化 Nvidia 的角色。我認為它在世界上扮演著非常嚴肅的角色。我非常慶幸它是一家美國公司，且有一位美國執行長。其實我是真心這麼說的。為此感謝上帝。在 Nvidia 的時間軸中——同樣的，我並不了解貴公司的全部——您會說貴公司從電玩遊戲（像電玩這樣看似無害、不完全具有國家安全範疇的事物）轉變到「好吧，我們正在觸及國家安全領域，需要更關心的不只是貿易合規，而是正在發生的事情」？這種轉變是什麼時候開始發生的？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 這真是個好問題。我<span class="hl-c">將近 10 年前</span>加入時，它主要是一家電玩公司，所以大概<span class="hl-c">三分之二、70% 是電玩</span>。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 那時我不會想到這一點。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是啊。誰都不會。而我們當時只是試圖打入資料中心世界。接著在川普第一任（Trump 45）政府期間，我會說關於出口問題的討論並不多。他們對<span class="hl-p">華為（Huawei）</span>等實體清單的做法非常有針對性。在拜登政府的前幾年，這方面的討論也不是很多。我不記得 ChatGPT 何時問世，但我會說出口管制真正開始引起我們注意，應該是在 <span class="hl-c">'22 年夏天</span>，當時我們收到商務部關於 A100 的<span class="hl-g">「已獲通知（Is informed）」信函</span>。所以那算是第一次。而且那是一項相當狹隘且有針對性的規定。然後從那之後，隨著時間推移，規定變得越來越複雜、越來越嚴格。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 在政府、商務部、合規這些外部因素之外，就你們身處其中的內部而言，您是否曾說這裡面有國家安全成分，或者這是用來極快地處理數據，或者任何會讓您評估這正在為政府——或者如果給錯政府，潛在的外國對手——提供超級動力的事物？有沒有——除了商務部對你們說的時候之外——一個頓悟時刻或類似的情況？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，我會說我們——</p>
+<p class="block-card block-spk"> <span class="speaker">Mast 主席.</span> 或者一個時期。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我們有過頓悟時刻嗎？這是個好問題。當然從一開始，我們就知道受禁運國家——<span class="hl-p">伊朗、古巴、北韓</span>——什麼都不該拿到。我會說，至少我當時的想法是，我們提供的不是大宗商品，而是算力，並試圖與 CPU 競爭。而且有許多不同方法能達到相同的最終結果。我們想成為效率最高的。我會說，我們是什麼時候第一次從國家安全的角度去思考這件事的？我想有一個——抱歉在這裡稍微岔開一點，但大致有兩個不同的領域。我想超級電腦領域、能源部（DOE）領域，那一直都與國家——</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我們的實驗室，勞倫斯利佛摩或類似機構。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。是的。是的。沒錯。那些是不同種類的系統。然後在 AI 的脈絡下，我會說晚得很多，我們才開始思考正在被提出的一些國家安全辯論與考量。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您提到了 2022 年夏天的那封「已獲通知」信函。您幾分鐘前描述的那些合規架構在 2022 年之前就已經存在了嗎？還是 2022 年之後有實質變更，或在收到那封「已獲通知」信函後才建立？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想 2022 年時流程是一樣的。規定不同了。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您描述的那些內部合規流程是什麼時候建立的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我剛開始任職時，我們的貿易合規團隊比較小，因為我們的產品基本上完全不受管制。後來我們延攬了 <span class="hl-p">Mike Lutz 先生</span>，他是一位經驗豐富的貿易合規律師，由他建構起這套專案。我不記得他何時加入。大概是 <span class="hl-c">2018 年</span>。然後他就從那裡開始建構。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。所以那是在 Nvidia 仍主要把自己當作電玩晶片公司的時期。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 一家電玩——是的，一家有志在資料中心與 Intel 和 AMD 競爭的電玩公司。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但在 AI 晶片貿易的國家安全意涵對 Nvidia 變得明顯之前。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想這樣說很公允。當時我們確實有 DGX-1，所以我們對 AI 產品有興趣，但非常早期、處於萌芽階段。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 而最終，如果您與全球貿易合規團隊或——您稱之為 NPN 團隊——得出了不同的結論？如果您不同意他們對新客戶妥當性的結論，您有能力推翻他們嗎？如果您不同意他們，那只是建議嗎？還是您處於可以說「我是總法律顧問，我們不做這筆生意」的位置？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 如果全球外勤營運團隊或全球貿易合規團隊想納入某人，而我覺得我們不該這麼做，我想他們會聽從我的建議。如果他們覺得我們不該納入某人，我也不會推翻他們。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 這取決於原因。所以如果只是我覺得這家公司對我們形象不好、公關不佳，或者只是讓我覺得不自在但並不違法，那我想最終由業務端決定，也就是 Jay 或 Raymond。也許我們的財務長 <span class="hl-p">Colette</span> 也會參與。<span class="hl-y">如果我說某件事違法，那就完全行不通。我是說，他們必須守法。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我現在想就 <span class="hl-c">2023 年</span>期間的一位特定新客戶問您幾個問題：<span class="hl-p">Megaspeed International</span>。我們了解 Megaspeed International 是一家總部位於新加坡的新興雲端（neocloud）供應商——或者在 2023 年是一家總部位於新加坡的新興雲端供應商。是否正確？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我相信沒錯。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在 Megaspeed International 成為 Nvidia 客戶之前，您是否參與過或看過對該公司進行的任何盡職調查？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我想我沒有參與，我想我也沒有看過。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在核准客戶取得首選雲端合作夥伴資格前，Nvidia 是否會進行任何額外的盡職調查？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 指哪個時間點？今天嗎？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 2023 年。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。所以我相信我們有做。NPN 有很多種。我稍早用 NPN（Nvidia Partner Network）這個詞時，那幾乎可以包括任何想以某種方式與 Nvidia 產生關聯的人。我相信對於雲端廠商，WWFO 團隊與全球貿易合規團隊都會比對一般 NPN（例如只想當電玩經銷商的廠商）更仔細地審查他們。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Nvidia 是否會對 Nvidia 產品的最終購買者保持任何監督，以及他們是否持續遵守出口管制義務？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 這是指 '23 年嗎？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> '23 年到 '25 年之間，該期間的任何時間點。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的，在那個時候，我會說他們會詢問有關 NPN 的計畫，或者——抱歉——有關雲端或成為 <span class="hl-g">NCP（Nvidia 雲端合作夥伴，Nvidia Cloud Partner）</span>的計畫。<span class="hl-y">在 NCP 營運期間他們是否會保持監督？我不知道他們是否會這麼做。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 昨天我們從黃先生那裡聽說，Nvidia 有義務確保其客戶——即原始設備製造商——遵守美國出口管制法律。對於——我稱之為 OEM——OEM 的客戶是否遵守美國出口管制法律，Nvidia 是否有類似的責任？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 就這個例子來說，是雲端廠商。如果我們有任何資訊或理由相信某家雲端廠商會違反出口管制，那我們就不該出貨給他們；不該出貨給 OEM 再轉交給該雲端廠商。<span class="hl-y">我不認為我們監控或有能力監控雲端廠商的持續性客戶。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以您沒有任何掌握，而且您的立場是 Nvidia 不對客戶——也就是雲端客戶——是否遵守出口管制法律負責？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不完全是這樣。如果一個雲端客戶——所以有 Nvidia。有 OEM。然後有雲端客戶。如果 Nvidia 有理由相信、握有知識或資訊顯示該雲端客戶將會轉運，那當然——嗯，我們就有責任不出貨給該 OEM 轉交給該雲端客戶。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 這樣很有幫助。現在談談更多關於 Megaspeed 的細節。<span class="hl-y">2023 年時您是否知道 Megaspeed 最初是由一家名為 7Roads 的中國公司所擁有？</span></p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我想不知道。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您現在知道這個事實了嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我看過報導說 <span class="hl-p">7Roads</span> 在某個層面上是 Megaspeed 的前身/母體之一，但確切的先後順序我不確定。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 如果我告訴您，Megaspeed 最初是中國公司 7Roads 旗下名為 7Roads International 的新加坡子公司，聽起來準確嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我無法反駁這一點。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在 2023 年或 2024 年的任何時候，您是否曾被告知在 <span class="hl-c">2023 年 11 月 10 日</span>前後，7Roads 開始將 Megaspeed 的所有權轉讓給一家名為 <span class="hl-p">Swiftdata</span> 的新加坡實體？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有，我當時不知道。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。在同一個時期，2023 到 2024 年——其實我們把範圍擴大。在 2023 年到 2025 年底之間的任何時間點，您是否知道 7Roads 在 2023 年 11 月 10 日前後開始將 Megaspeed 的所有權轉讓給一家名為 Swiftdata 的新加坡公司？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不知道那是不是《紐約時報》報導裡的內容。如果是，那就是我得知此事的途徑。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。在同一個時間段內的任何時間點，您是否知道 Swiftdata 是於 <span class="hl-c">2023 年 10 月 31 日</span>前後在新加坡註冊成立的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想不知道。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是什麼時候第一次知道 <span class="hl-p">Alice Huang</span> 在 Megaspeed 擔任的職務？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我是在 '25 年夏天或春天第一次知道 Alice Huang 的職務，當時我第一次接到 Nvidia 高層聯繫，告訴我她遭到約談/訊問。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 聯繫您的是誰？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-p">Raymond Teh</span> 聯繫我的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teh 先生是否說明是誰在訊問 Alice Huang？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">Teh 先生表示，他與 Jensen 和 Jay 與 Megaspeed 的律師及 Huang 女士開過會或通了電話，而她曾遭到新加坡政府訊問。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我只想確認我聽得沒錯。Teh 先生告訴您，Megaspeed 的律師、Jensen Huang 與 Jay Puri 之間有過一次會議？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想沒錯。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 這是在 <span class="hl-c">2025 年春天</span>前後嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想沒錯。我的——時間線有點難記，但那是 '25 年的春天或夏天。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那是您第一次得知新加坡當局可能對 Megaspeed 展開調查嗎？</p>
+<p class="block-card block-a"> <span class="qa-a">答</span> 新加坡當局方面，是的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您先前是否曾得知任何其他當局對 Megaspeed 的調查？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我相信我們在 '24 年底收到過 OEE 的紀錄調閱要求，他們正在進行裝運後查核，而我們提供了他們出貨紀錄。</span>我們與 OEE 關係良好。他們會問問題，我們就把他們要的任何東西給他們。據我了解，那次裝運後查核結果沒問題。然後我聽到的下一件事，我記得就是這次新加坡政府的訊問。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 為了逐字稿的紀錄，OEE 是什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-g">出口執法辦公室（Office of Export Enforcement）</span>。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那是在美國商務部嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我相信是的。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 您準備好讓我——沒問題？我想先只停留在 2023 年這個窗口一下。我確定你們昨晚有談過，或者我想你們有談過，關於我們的一些問題。我想釐清的目的是，2023 年當時 Nvidia 的規模與今天相比如何，因為很多時候我們在接下來幾小時的對話中會說，「喔，這是一家三兆、四兆、五兆美元的公司。」2023 年並不是那樣。所以我認為像 Megaspeed 這樣的公司帶來的營收規模，放在不同的角度來看很重要。所以我告訴您我的了解，您可以告訴我您是否認為準確，或用您想回答的方式回答。我的了解是，<span class="hl-c">2023 年第 1 至第 4 季的營收大約是 1,100 億美元</span>。再往下說，<span class="hl-c">我們開始談到 Megaspeed 的第 4 季，大約是 220 億美元，200、220 億美元</span>。聽起來跟您知道的接近嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 有可能。我得回去查申報文件。但過去這段時間營收確實有顯著成長——</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 或許稍後休息時您去查一下，然後稍後在逐字稿中為我們確認？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 好。<span class="hl-c">我們現在的運行速度大約是一季 1,000 億美元，對吧？</span>那 '23 年是多少？您說的可能是對的。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 好。然後這就是對我來說更模糊的地方，黃先生也想不起來是多少。在我們檢視的這個時間窗內，來自 <span class="hl-p">Megaspeed</span> 的營收是多少——基本上是從 <span class="hl-c">'23 年 11、12 月到他們合作結束的 '25 年 6 月</span>，這一年半的時間窗？<span class="hl-c">他說肯定超過 20 億美元，也許 30 億美元。我算出來比較接近 100 到 120 億美元。</span>但那裡面有個很大的落差。您能更清楚說明在這一年半的時間窗內可能是多少嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我手邊沒有可靠的數字。我得回頭找我們的財務團隊，請他們試著從系統中交叉推算並弄清楚。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 好。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 回到這裡的 2023 年期間，除非有提出警示旗標（flags），否則您會——您會知道對新客戶的盡職調查嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 通常不會，除非他們有問題。所以如果 Amy 或 Mike 或其他人對規定有疑問，或他們感到困惑，就算沒有警示旗標，他們也可能向我反映。但除此之外，不會，不會有人告訴我。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 而且您在那個時期沒有被告知 Megaspeed 的事？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想沒有。我想沒有。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 如果您當時沒有被告知 Megaspeed，是否可以合理假設 Nvidia 的盡職調查流程當時在 Megaspeed 身上沒有發現任何重大問題或紅色警示（red flags）？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想這樣說是公允的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> <span class="hl-y">儘管 Megaspeed 的所有權轉讓給了一個看似幾天前才成立的空殼公司，而且 Megaspeed 當時營收為零美元？</span></p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">是的。我不確定盡職調查流程當時是否有您所說的那些紀錄或資訊。但我認為可以公允地說，盡職調查流程沒有發現任何紅色警示，並在 '23 年納入了他們。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 2023 年時，盡職調查流程對新客戶所有權架構的審查深入程度如何？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 就所有權架構而言，我會說是雙重的。第一件事是全球外勤營運團隊必須認定這是一家我們想與之建立關聯、或他們想與之建立關聯的公司。我想當時的輪廓其實取決於全球外勤營運團隊。所以他們會——只要能讓他們安心的做法，他們就會做。然後當時的全球貿易團隊我想會與全球外勤營運團隊合作，走完了解客戶（KYC）的標準流程。<span class="hl-y">當時他們是否會要求提供公司登記紀錄？我不知道。如果他們沒有要求，我也不會驚訝。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以一份僅證明 Megaspeed 由新加坡實體擁有的基本聲明書，大概就足夠了？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不確定在那個案例中聲明書具體會是什麼內容，但全球貿易合規團隊會審查它。如果他們看到什麼覺得引起疑慮的東西，就會進一步追查資訊。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您知不知道誰能確定並詳細說明當時統一的標準是什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想您得回頭找全球外勤營運的領導層，然後向全球貿易的執行人員查核。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那些人會是誰？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 就全球外勤營運而言，東南亞地區的起點會是——嗯，我得回去查。我想在 Megaspeed 的案子裡，負責看的人可能是層級較低的同仁。層級較高的人會是像 Raymond 和 Jay 這樣的人。但當時有些層級較低的人，算是怎麼說呢——負責統籌、協助盡職調查與納入流程。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是什麼時候第一次與 Megaspeed 的任何高管溝通？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我第一次與 Megaspeed 任何高管溝通是在 2025 年，在 Raymond、Jay、Jensen 綜合表示 Huang 女士遭到訊問之後。我與自稱是 Megaspeed 法律顧問的人通了話。我想 Huang 女士當時也在電話線上。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您在——2025 年——的任何時間點，是否曾就 Megaspeed 與美國商務部有任何溝通？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我有。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 什麼時候？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 在我聽說 Huang 女士遭到新加坡——我想他們曾暗示，也許是新加坡政府在訊問她，但可能與 <span class="hl-g">BIS</span> 有關之後。<span class="hl-y">我聯繫了 BIS，試圖弄清楚發生了什麼事</span>，以及是否有我們需要知道的事，或是我們能提供什麼給他們以釐清狀況。新加坡政府先前曾因我們的 SEC 申報文件以及我們記錄地理營收的方式（帳單地址 bill-to 與出貨地址 ship-to）而對我們不滿。我不太確定這次的問題是什麼。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您在 2025 年的任何時候——其實是，您是否曾在任何時候向商務部表示，他們應該或不應該將 Megaspeed 列入實體清單？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想沒有。那不是我能決定的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是否曾鼓勵或勸阻商務部將 Megaspeed 列入實體清單？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有，我想沒有。<span class="hl-y">我們後來自己封鎖了 Megaspeed。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那是什麼時候發生的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我確定我們是在 2025 年 10 月封鎖他們的。</span>我不確定在那之前是否還有其他封鎖。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想就該項封鎖的含義問您幾個問題。一項封鎖——其實我先問一個前提問題。您是否知道 Megaspeed 在馬來西亞有一家名為 <span class="hl-p">Speedmatrix</span> 的營運子公司？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我知道。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對 Megaspeed 的銷售封鎖，是否也會封鎖對 Megaspeed 關係企業與營運子公司（包括 Speedmatrix）的銷售？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不一定，這也是為什麼我相信我們在同一時間也封鎖了 <span class="hl-p">Speedmatrix</span>。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在同一時間。在十月？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 在十月，是的，不是同一天就是隔一天。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是否知道有報導稱 Megaspeed 在 <span class="hl-c">2025 年 6 月</span>被列入 Nvidia 內部的「禁止銷售（do not sell）」名單？</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 抱歉。<span class="hl-g">商務部與司法部在 2025 年 6 月表示，Nvidia 將 Megaspeed 列入了「禁止銷售（no sell）」名單。</span></p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。我有看到那則說法。我不確定——我只確定我們是在十月做的。我不確定六月是否也發生過。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 商務部或司法部在發布那項聲明前有徵詢過您嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 據我所知沒有。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您認為他們是怎麼得出 2025 年 6 月那個日期的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 也許他們是在報導中看到的。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 抱歉。您介意釐清一下嗎？當您說「報導（reporting）」時，您是指公開報導，還是指報導 Nvidia 提供給美國政府的文件？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 喔。我以為有一篇報紙文章或媒體報導。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我是在釐清您指「報導」時的意思。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。抱歉。是的。我指的是媒體，不是我們提交給 BIS 的東西。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 當一家公司被列入「禁止銷售」名單或您所說的封鎖名單時，您在該決定之前會收到通知嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 有時候會。不總是會。把某人列入「禁止銷售」或封鎖名單的決定，可能由 WWFO（全球外勤營運）的人做出，而且經常如此；也可能由全球貿易的人做出；或者可能是我要求的，因為它具有——它能讓你先封鎖某人，之後再處理其他事。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 如果他們是一家照我計算方式來看、對 Nvidia 很重要的公司——Megaspeed 對 Nvidia 的重要性，就像我說的，潛在來說在一年內佔了<span class="hl-c">單季營收的 50%</span>——那是否會達到讓您被告知的程度？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，我不知道他們是否曾經佔到 50%。那會讓我非常驚訝。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 一年半下來他們大約等於——那是我算的帳，我當兵練出的算術。但就像我說的，這就是為什麼我要你們的數字。一年半下來，他們大約佔了你們 2023 年第 4 季營收的 50%，放進這個脈絡來看似乎很可觀。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。我不太能 [聽不清楚] 這個數字。對我來說這看起來非常高，因為我們最大的客戶當然是美國的 CSP 與美國的 OEM。所以我會非常——那會讓我驚訝。不過，如果是重要客戶、非常重大的客戶，而 GTC 團隊、全球貿易團隊想實施封鎖，那他們可能會告訴我。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以只是為了讓我跟上進度，針對 Megaspeed 的封鎖，您有事先收到通知嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">針對 Megaspeed 的封鎖，我就是說「我們封鎖他們吧」的那個人。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您做的決定？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我說我們封鎖他們吧。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您決定封鎖 Megaspeed 的理由是什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">那是在《紐約時報》那篇報導刊出後不久，我們一直在進行自己的裝運後查核。</span>我們想——我們看到報導對 Megaspeed 這些人提出質疑，我們基本上想查明產品是否在它們該在的地方。於是我們派人前往 Megaspeed 辦公室或 Megaspeed 資料中心據點。其中有一個在馬來西亞。<span class="hl-y">我們的團隊去了馬來西亞據點並回報——這是我盡力回憶的內容，我不確定我記的百分之百精確——但我記得他們回報說，Megaspeed 表示馬來西亞政府說正在對該設施進行檢查，因此我們的人不能像開箱之類的。一切都必須保持原狀。而且是馬來西亞政府這麼說的。我們收到的訊息就是這樣。我當時的反應就是：「這不夠好。」我希望我們的人能進到裡面看到一切。如果他們被告知基於任何理由不能進去，我就說：「封鎖他們吧。」</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您能告訴我，您是什麼時候把 Megaspeed 被封鎖這件事通知執行長的嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我通知了他——得小心特權問題——但就是立刻。</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 所以您說「立刻」，是什麼意思？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 喔，當我——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 我的意思是，您有——我們說的是六月嗎？十月嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-c">我指的是十月的那次封鎖。</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 六月那次，我對那件事發生沒有任何印象。我有印象的是我剛說的馬來西亞查訪，促使我說現在把他們列入封鎖。我想我有告訴他。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您有給他封鎖的理由嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 在特權方面我得小心一點。但我認為理由相當清楚。我們正在進行自己的裝運後查核，卻沒能取得我們想取得的查核權限，所以我當時的看法是，先這樣了，把他們列入封鎖。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 依您的意見，Nvidia 現在能確認全球所有受出口管制的 GPU——讓我重來一次。<span class="hl-y">Nvidia 目前是否知道所有出口管制——已出口至海外受管制的 GPU 現在都在哪裡？</span></p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">每一顆嗎？不知道。</span></p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 這對我來說很合理。我的意思是，我們談論的是多年來售出的晶片，諸如此類。顯然，任何人都可以隨手拿走什麼東西。我承認這就像問國會：「你們知道每一台電腦在哪裡嗎？」但為了讓您回答，請給我您認為為什麼的答案。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 至於為什麼我們不知道？嗯——</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 無論是「這是障礙」還是時間長度。您認為為什麼的答案是什麼？這對我來說確實很合理。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。我們透過許多不同管道銷售，而且沒有——<span class="hl-y">這些不是內建追蹤機制的產品。所以這就像電腦或筆電一樣。</span>所以如果你問 Dell：「你們所有的 Dell 筆電都在哪裡？」沒人知道。或者問 Toyota：「你們所有的車都在哪裡？」它們最後流向，你知道——ISIS 用它們當武裝改裝車（technicals）之類的。所以基本上原因就是這樣。我要說這是我們已經研究了相當一段時間的事，因為我們真的很想找到一種方式，來框定、處理、界定、定義任何轉運的範圍，並能告訴人們我們有多少把握。我們可能談過——我想我們先前可能跟貴方幕僚談過 <span class="hl-g">Fleet Intelligence</span>——</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我們談過。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> ——這是我們一直試圖推出並正在鋪設的東西，<span class="hl-c">現在已有超過 10 萬顆 GPU 納入其中</span>。但我認為需要像那樣的機制，才能真正給你們更好的掌握。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> Rubin、Blackwell 不是 H100，而 Rubin 遠超 Blackwell，對吧？您認為從現在往後看，知道它們在哪裡、有一套機制知道它們在哪裡，是否重要？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我很希望能有一套機制知道它們在哪裡。我其實對此非常樂觀且感到振奮。不一定要是 Fleet Intelligence。我不是說每個人都得用跟我們一模一樣的東西。但能有一套機制，讓我們對至少多數重要系統有相當好的掌握，我想會是一件好事。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 您為什麼想知道它們在哪裡？除了我想你們從維修保養、協助與設定中獲得營收之外，您為什麼想知道它們在哪裡？或者您為什麼認為這很重要？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 這其實不是為了營收，因為我想我們從服務中賺得不多。這真的是為了我們今天在這裡的原因，我認為能夠立刻說「這就是一切所在之處」，並對此有一定把握，對各方都有好處。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您可以說明一下封鎖或「禁止銷售」名單嗎？Nvidia 將實體列入「禁止銷售」或封鎖名單時，試圖達成的目標是什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，有多重目標。有時候只是為了爭取——只是給我們自己更多時間做進一步盡職調查。有時候是把某人放上去，因為你永遠不想讓他們再回來。它基本上就是說不要賣給他們。不一定永遠如此。某個時間點可能會移除。但目標是確保在我們希望那件事發生之前，我們不會出貨任何東西，也不讓我們的合作夥伴出貨任何東西給這些下游對象。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以您說「而且我們的合作夥伴不出貨任何東西」。<span class="hl-y">這是否代表當某個實體被加入 Nvidia 的「禁止銷售」名單時，Nvidia 所有的 OEM 都會收到通知？</span></p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我不認為他們會自動收到通知。</span>我想我們系統的運作方式是，當 OEM 想向（比方說）NCP 進行銷售時，他們通常——我想他們應該——會告訴我們他們想這麼做。所以當他們說——如果 OEM 告訴 Nvidia：「我想賣給某個 NCP」，而該 NCP 在「禁止銷售」名單或封鎖名單上，那 Nvidia 就會說不行。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 每當您將實體加入「禁止銷售」名單時，是否有像是「該實體及其子公司」的標準政策？還是只有這個列出的地址？每次加入時封鎖的範圍是什麼？封鎖的精準度如何？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我不知道我們對此是否有放諸四海皆準的政策。我想——舉 Megaspeed 為例——當我們說把他們列入「禁止銷售」和封鎖名單時，大方向是封鎖他們及其子公司。我不記得我當時有提到 Speedmatrix。我不記得了。但我知道 GTC 團隊也封鎖了他們。所以我猜他們做的就是找出我們知道的關聯方，也一併封鎖。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您說 OEM 合作夥伴如果要出貨給 Nvidia 雲端合作夥伴，政策是要求他們提前通知您？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不確定是強制要求、還是應該如此、或是通常如此。但我的預期是——而且我想業務運作的方式是——他們通常會。但我不確定是不是百分之百如此。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在將這些實體列入 Nvidia 封鎖名單後，Nvidia 是否曾收到任何 OEM 合作夥伴通知要對 Megaspeed 或 Speedmatrix 進行額外出貨？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我沒有看過這方面的證據。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Nvidia 是否在將他們列入名單後立即通知所有 OEM 合作夥伴？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不記得我們有這麼做。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 有什麼原因嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我沒有特別的理由，只是我想當時的預期是，如果你把某個對象放進我們的名單，OEM 就會告訴我們：「嘿，我們想出貨給這些人」，而這就能有效阻止他們進一步出貨。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您說有時候是為了爭取時間做裝運後查核。自從封鎖 Megaspeed 和 Speedmatrix 以來，Nvidia 能否交代 Megaspeed 和 Speedmatrix 購買的所有 GPU 去向？</p>
+<p class="block-card block-plain"> <span class="stage-dir">[上午 10:02]</span></p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，我們確實——我們確實回頭去查了，我們——我不敢說每一顆都能交代，而且今天已經過了很多時間，所以我不知道從我們檢查到現在可能發生了什麼事，但我們確實取得了查核權限。我們確實回頭去了。團隊去了多個據點，他們回報的情況顯示這是一家正在成長的雲端公司，已經部署、已經上線運作。有些 GPU 還在箱子裡尚未部署，但那些是較新的，這並不令人意外。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 他們能否交代售予 Megaspeed 或 Speedmatrix 的每一顆 H100 或 Blackwell？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不記得確切數字。很接近。很接近。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 多接近？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">接近到讓我們——讓我們覺得——他們沒有發生任何轉運。</span></p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 抱歉。釐清一下，當你們做這些盤點清查時，是清查 Nvidia 與該實體之間的直銷，還是也清查透過 OEM 合作夥伴的銷售？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我們看的是透過 OEM 合作夥伴的銷售。所以我們——我們的紀錄顯示我們所了解的 OEM 出貨給 Megaspeed 的數量，然後我們把那與——據我了解我們把那與我們團隊在資料中心設施現場看到的做比對。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 這是對該等實體擁有的所有設施進行搜查/清查，還是某些設施？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不記得是不是每一處都去了。我們去了很多處。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以當時是否做了一個推論，認為他們所看到的模式，在他們未檢查的設施中也在延續？是否正確？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不記得。我不記得是否有一些我們沒檢查的設施。我得回去查。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以您知不知道 Nvidia 員工或他們的代理人，能夠實體查核多少顆、或百分之多少的 H100 與 Blackwell 確實位於 Megaspeed 所說的地方、也是您以為它們會在的地方？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我相信比例非常高，但我沒有確切數字。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> <span class="hl-c">百分之八十</span>聽起來差不多嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-c">喔，我想——我認為比那更高。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您知不知道誰會知道這個百分比？是否有文件可以顯示？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 應該會有——應該會有文件，是的。我們肯定有保留文件。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 只是為了確保我掌握時間線。'24 年底，BIS 的出口執法辦公室聯繫調閱裝運後查核的紀錄？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想沒錯。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但從您的角度來看，那不一定就是停止出貨的理由？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒錯，因為裝運後查核並不——那只是 BIS 在做他們的工作，如果他們去了那裡而那些東西——GPU 不在場，那才會是理由。但裝運後查核，我想他們只是在好好做份內的事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在進行所有這些——NVIDIA 自己的查核之後，您有沒有把這些查核結果告知商務部？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我們有。嗯，我們先做的是說我們已經做了自己的查核，不管怎樣，你知道，給我們任何有趣的資訊，如果你們有一些照片，所以我們問他們是否要相關資訊，如果我沒記錯，他們說好啊，可以給我們——就提供了那些資訊給他們。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 每當您向商務部提供資訊時，是多次提供嗎？是說「我們做了第一次查核，發現了 X」，還是說「我們對設施做了全面查核，找到了 X 百分比的晶片並交代了去向」？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想我們——我想我們在完成檢查後給了 BIS 事前提醒/說明。這是我記憶所及。而且，再說一次，我們當時正在跟 BIS 談，我想可能是別的事，我只是順便提了一下，我相信我說的是，嘿，我們——你知道，順帶一提，我們已經檢查過 Megaspeed 設施，結果看起來相當正常，如果你們想要，告訴我們，我相信他們說好，所以我們就寄給他們了。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 抱歉，您當時與之討論的那位個人是誰？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不記得確切姓名。有好幾位探員。我們在 '24 年開始與他們溝通。他們聯繫我們，想更了解我們在東南亞的業務。他們想知道特定公司，他們要公司名單，他們想更了解我們的業務是如何運作的。我想他們表達了有興趣某天來拜訪我們，我們跟他們談了很多次，提供資訊，回答他們的問題。我覺得這是非常好的合作關係，他們人也非常、非常好。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 不過，我想把時間線再釘得更清楚一點。您的團隊是什麼時候對 Megaspeed——對售予 Megaspeed 的晶片——進行審查的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 那應該是在 '25 年，而且——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 大約在 2025 年的什麼時候？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，在 <span class="hl-c">'25 年十月《時報》報導</span>期間正在進行。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。您——</p>
+<p class="block-card block-spk"> <span class="speaker">Smith 先生.</span> 等一下。讓他把話說完。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 然後在那之後繼續進行。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您提到 2024 年曾與 BIS 探員有過對話。是否正確？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> BIS 在 2025 年 10 月之前有對 Megaspeed 提出任何疑慮嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想沒有。他們問了——他們跟我們的 GTC 團隊談過。我想他們沒有標記任何疑慮。比較像是——我想他們想摸清整體局勢，誰是誰，他們在幹嘛、在做什麼。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是什麼時候第一次與 BIS 談到 Megaspeed？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我想我與 BIS 的第一次對話，應該是在 Huang 女士被拘留或訊問之後。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那是什麼時候？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 那是在 '25 年，而且是——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> '25 年十月？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不，不，不是十月。我想那是——那是 <span class="hl-c">'25 年春天左右</span>？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 另外也講清楚一點，當我說 BIS 時，您是否曾與 <span class="hl-p">Kessler 次長（Under Secretary Kessler）</span>有過關於 Megaspeed 的對話，而您不會認為那包含在「與 BIS 的對話」之中？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不，不，不。我說 BIS 時，心裡想的是包括 Kessler 次長在內。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。很好。所以是在 '25 年春天有過與 BIS 關於 Megaspeed 的對話。</p>
+<p class="block-card block-spk"><span class="speaker">Smith 先生.</span> 我想那不是他所說的意思，不過您不妨問他本人。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 我就是要請他釐清這一點。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是否正確？</p>
+<p class="block-card block-a"> <span class="qa-a">答</span> <span class="hl-y">嗯，在 Huang 女士遭到訊問之後的那段時間，我聯繫了 Kessler 次長。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在 Huang 女士遭到訊問後，您為什麼聯繫 Kessler 次長？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 正如我稍早說的，業務端發現他們有這家 NCP 遭到新加坡當局訊問，他們基本上要我弄清楚發生了什麼事，這是新加坡的事、還是美國的事，我們能不能——他們是否需要我們的資訊，他們能否給我們需要採取行動的資訊、做些什麼。而 Kessler 次長，他只是——我剛好認識他，所以我就打電話給他。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 當您說「他們」時，您是指商務部嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我以為我指的「他們」——我得看我的回答。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您說他們知道什麼、是否需要幫忙。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 喔，對，對，對。所以——我當時思考的目標是，我們有一家 NCP，其一名員工遭到新加坡當局訊問，如果這與 Nvidia 有關，我們要——我們需要為此做什麼。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Alice Huang 有要求您聯繫商務部嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我不記得 Alice Huang 有這麼做。她不是我的當事人。我的當事人是 Nvidia。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 有任何人代表 Megaspeed 或 Alice Huang 要求您聯繫商務部嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不覺得我是在代表 Megaspeed 或 Alice Huang 做任何事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在您完成 '25 年十月對 Megaspeed 的審查與調查後，您是否隨後回頭向商務部表示，依您的意見 Megaspeed 不該被列入實體清單？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我不記得曾說過把他們列入實體清單或不列入，因為我沒有他們擁有的全部資訊。那不是我們決定的，而且我們從未解除對他們的封鎖。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是否曾表示您認為 Megaspeed 不是問題？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不記得說過那樣的話。我記得說過，我對 Megaspeed 的了解是它試圖成為像<span class="hl-p">東南亞的 CoreWeave</span>，而我只是試圖——我們說的是哪個時間段？我們說的是春天嗎？是的，就是試圖成為東南亞的 CoreWeave。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 很遺憾，我們第一小時的時間就到這裡了。少數黨一小時結束後我們會回來。我們現在可以先脫離紀錄。</p>
+<p class="stage-dir block-card block-stage">[休會。]</p>
+</section>
+<!-- SECTION 4: ROUND 1 MINORITY (PAGES 35-61) -->
+<section id="sec-r1-min">
+<h3 class="sec-title">04. 第一輪質詢（少數黨）：合規組織、白宮指示與高層接觸</h3>
+<p class="block-card block-spk"> <span class="speaker">[幕僚] 先生.</span> 好的。我們回到紀錄上。早安，Teter 先生。我的名字是 [已塗銷]，我是眾議院外交委員會<span class="hl-p">少數黨首席議員 Gregory Meeks</span> 的資深法律顧問，與我同行的有我的同事 [已塗銷]，副主任法律顧問。在場的還有 [已塗銷]，委員會專業幕僚，以及 [已塗銷]，委員會幕僚長。在進入問題之前，我確實有一個簡短問題要問 Meeks 首席議員和 <span class="hl-p">Khanna 首席議員</span>。兩位是否都同意遵守眾議院規則，並代表貴方幕僚同意遵守今天訪談的眾議院規則？</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 我同意。</p>
+<p class="block-card block-spk"><span class="speaker">Khanna 先生.</span> 我同意。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 好的。謝謝。現在我把時間交給 Meeks 首席議員做簡短開場說明並開始提問。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 謝謝法律顧問。早安，Teter 先生。很高興見到您並認識您，感謝您今天出席我們面前。我誠摯希望您在回答時能坦率且配合，因為美國人民有權知道，您的作為、Nvidia 的作為以及本屆政府的作為，究竟有沒有危及這個國家的國家安全。這項調查涉及兩大核心責任：<span class="hl-y">Nvidia 防止其先進晶片遭到非法轉運的責任，以及政府依法且不偏袒地執行出口管制的責任。</span>我打算在第 <span class="hl-c">120 屆國會</span>中於眾議院外交委員會繼續推進這項調查，我會順著事實所指向的方向追查下去。所以我的第一個問題是，一旦進入第 120 屆國會，您是否會繼續在調查中協助委員會？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我們會盡力，是的。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那是「是的」嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的，長官。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。如果我們的調查提出與您相關的額外問題，您是否同意再次出席眾議院外交委員會？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 若貴方調查提出額外問題，我樂意考量任何再次出席的請求。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那是「是的」嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 如果我有空，是的。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那麼，Teter 先生，您在 Nvidia 歷來擔任過哪些職務？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我是總法律顧問，我剛加入時，負責就公司幾乎想得到的任何法律議題提供建議，包括合約、勞動、專利、智財訴訟、商事訴訟、反壟斷。當時我們對出口管制完全不了解。我還有些非常奇怪的單位隸屬於我，後來我得以移交出去。您可能不信，<span class="hl-y">實體安全（physical security）</span>曾隸屬於我。<span class="hl-y">網路安全（cybersecurity）</span>的一部分曾隸屬於我。還有 <span class="hl-y">401(k)</span>。所以那是個很奇怪的組織架構，我有很多職責，而我一直試圖做的是回到我的核心。我是律師，我可以提供法律建議。我不是行政管理者出身，我想試著把我的角色更往我本質的核心靠攏，也就是當一名律師並提供建議。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 所以您現在是總法律顧問兼副總裁。那是您目前的職稱，對嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">是的。職稱我想是執行副總裁（EVP）、總法律顧問，還有公司秘書。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 您也是合規部門的主管嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我不是合規部門的主管。我們有一個由三位高管組成的合規委員會，負責審查全公司任何關於合規的申訴。我不在那個委員會裡，部分是出於自願。</span>我想當能向委員會成員提供建議的律師，而不是也在委員會裡投票的律師。全球貿易合規團隊確實透過我向上匯報，所以我對它有監督權。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那麼，在出口管制方面，誰負責 Nvidia 的合規？是您嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，我會說這是全公司團隊合作的成果。核心的一部分始於全球外勤營運或業務銷售團隊，他們往往會攔截可疑的交易或客戶。它包括全球貿易合規團隊，透過他們的全球貿易合規查核為所有銷售提供建議與審查。最終也包括公司裡其他任何從事出口或再出口的人員。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 嗯，讓我只是——您有沒有那些負責 Nvidia 出口管制合規的人員姓名？昨天，黃先生表示您是他溝通的對象，他依賴您。他在談到自己身為執行長確保聘用最優秀人才的職責時對您讚不絕口，並提到您的名字是他所倚重的人。這樣說正確嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，我不會這麼說。黃先生常會跟我談這件事。如果他對出口管制局勢、規定有疑問，那黃先生當然會找我並問我那些——那些問題。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 您說這個——合規團隊是由大約三個人還是八個人組成的？我只想——</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 不是。<span class="hl-c">今天，全球貿易合規團隊我想大約有 53 個人，53 位同仁</span>，他們分布在世界各地，大多在美國，他們與許多外部事務所密切合作提供建議與諮詢，最主要的是 <span class="hl-g">Akin Gump</span>，然後他們使用各種不同工具協助調查。那個 53 人的團隊與全球外勤營運團隊密切合作——無論是做盡職調查還是其他事情。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 所以我感興趣的是，Teter 先生，我們知道，我們前天聽說，增設了一個新的<span class="hl-g">全球合規長（chief compliance officer）</span>職位，所以我想知道那是誰；還有<span class="hl-g">安全長（chief security officer）</span>，我想知道那是誰；以及<span class="hl-g">全球情報副總裁（vice president of global intelligence）</span>職位，那是誰，他們向誰匯報，在公司待了多久，如果我們能拿到這些資訊的話。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 稍等一下。我想確保我沒有漏掉。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 還有，是誰認定需要這些職位，因為這些職位直到最近才出現？所以是您認定需要這些職位，還是誰說我們現在在合規方面需要這些職位？我也知道有聲明說，您現在——<span class="hl-y">Nvidia 現在正停止向中國銷售 H200，並要求非美國雲端供應商進行晶片追蹤</span>。所以我也想知道是誰做的這項決定以及何時做的。如果您知道，您現在可以告訴我們；如果不知道，我希望稍後能拿到這些資訊，因為我想花一點時間談談新的全球合規長職位，因為——那是誰。我的意思是，我最初以為那是由您的職權範圍劃分出去的，所以我不知道它現在是在您的職權範圍內還是之外。您能告訴我們嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 好。<span class="hl-y">所以全球合規長是一個新的高管層（C-suite）職位。我們還沒聘用任何人，但我了解目前正在篩選多位非常優秀的候選人進行小組面試，我想我們推進得非常、非常快。</span>全球合規長將負責全方位的合規。所以我會說不只是出口管制，而是泛指一切合規；據我了解，那個人將有兩種匯報職能。日常事務上，那個人將向執行長匯報。我相信、我的預期是，全球合規長的任免或薪酬不能由執行長單方面決定，董事會將——董事會必須給予建議與同意。此外，若發生某種情況，全球合規長也會向董事會匯報——</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那以前是您職權範圍的一部分嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 不，我不會這麼說。如果談合規，我會說合規委員會才是最接近處理全方位合規的單位。我比較像是總法律顧問的角色，至於出口團隊，他們向上匯報並透過我呈報，我可以給他們建議與諮詢並——</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 所以我真的很需要知道，那麼在出口管制合規方面，是誰在負責？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我想那是——就像我稍早說的，不只是單一個人。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 嗯，誰會——您知道，如果有關於出口管制及其中合規的問題，您會去找一個團隊或一個小組嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，如果有相關問題——</p>
+<p class="block-card block-spk"> <span class="speaker">Meeks 先生.</span> 如果黃先生對出口管制有疑問，他會去找誰？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 對。所以那些是——讓我拆開來回答。有幾個問題，我想確保給您想要的答案。如果黃先生對出口管制有疑問，如果他有相關疑問，我確定他會問我，問我的看法。如果我對出口管制有疑問，我會問全球貿易合規團隊，我常常對出口管制有疑問就會問他們，也會問 Akin Gump 事務所。負責確保合規的人員包括全球外勤營運團隊、全球貿易合規團隊、負責出貨的營運團隊、財務團隊，以及我們高管層的每一個人。所以如果任何人看到任何事，每個人都有角色要扮演，這就是我會那樣回答的原因。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那麼您對那個團隊裡的每個人都有究責權嗎？誰——在這個架構裡總得有人對某人究責吧，我想像中是這樣。我試著找出那個人是誰。黃先生說其實不是他。他有點暗示可能是您或其他人。誰負責確保——特別是就出口管制而言——他們合規？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 所以在究責方面，如果任何人看到不合規或違反出口管制的行為，那就是違反我們的行為準則，因為那會被舉報給合規委員會，可以舉報給我，也可以舉報給 Jensen。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 所以，聽著，因為這種出口非常重要。看起來 <span class="hl-c">Nvidia 已經從大約 600 億美元的公司成長為將近 4 兆美元的公司，這在一段時間內價值增加了超過 6,000%</span>，我相信可以公允地說，那種成長有相當大的份額來自出口，你知道，海外業務。既然在海外出口方面發生了這麼多成長，從您所作的證詞中，我似乎真搞不懂究竟是誰在負責那塊。我原本以為根據我們昨天與黃先生的談話，那個人會是您。您卻告訴我們，先前不是任何單一個人。它是在一群不同的人之中。是否正確？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我想沒錯。我想，就像我稍早說的，黃先生如果對出口管制規定有疑問會問我。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 我想往前推進，因為我得留點時間給法律顧問。那麼，我試著弄清楚的是，你知道，因為這一切都是新的，這是不是反映出原本那個團隊或原本在那裡的人，你知道，已經不再有能力管理一個有效的合規部門，因此，他們決定設立這個新角色讓某人接手，因為以前沒有做到，所以才設立了某個機制。我會假設設立它是為了修補某些運作不如您所願順暢的地方。這會是正確的陳述嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我會換個方式說，我想您稍早談到成長時就點到了重點。公司改變得非常劇烈，世界也變了，規定也變了。很多事情都變了。隨著我們演變與成長，我認為現在是設立全球合規長的絕佳時機。也許幾年前這沒那麼合理，但以我們今天的地位以及我們涉足的各種不同事物來看，這簡直非比尋常。Nvidia 似乎處於一切事情的中心。簡直令人眼花撩亂（dizzying）。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 所以董事會也可能看到存在疏失，對吧？讓我問這個問題。您知不知道 AMD 有沒有專職的全球合規長？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那 Intel 呢？他們有沒有專職的全球合規長？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道。他們——不過我也不會驚訝。他們有相當龐大的架構，但我不知道。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 同樣地，Google 呢？他們怎麼樣？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> Google，一家非常、非常龐大且成熟的公司，我不知道有多少員工，20 萬人。我們有 4 萬人。所以我們——我們的重要性增加了，但相較之下我們還是小公司。Microsoft 有——</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 因此，您或公司裡其他人是否會與其他負責出口管制的上市公司對話，您會跟其他做出口管制的大公司交流心得嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我確實相信在出口管制圈子裡，想法與觀點的交流相當活躍。我不認為——嗯，這些公司有些立場非常不同。與我們最相近的會是 Intel、AMD。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 是否可以公允地說，Teter 先生，要等到發生一場可能威脅美國人民國家安全的國際醜聞，Nvidia 才意識到確實需要一個專職的……（口誤：chief comptroller office / 全球合規長）？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我在這一點上會說，我不會用那種方式來講。相關性不一定代表因果關係。我想我們本來就會看到、或即將看到許多這些步驟。隨著你成長、變得更大、更重要，設立全球合規長我想是必然的。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 但那直到這場醜聞發生才出現。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 眼下確實正在推進。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 似乎是在這場醜聞之後才出現，並不是醜聞前就已規劃的事。是否正確？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 喔，我們——考量設立全球合規長，我想這是任何企業有時都會考慮不同角色與不同——</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 不，但有沒有——在這場醜聞之前，你們是否有過對話說，我們需要建立或做出你們幾天前才做的這些改變？</p>
+<p class="block-card block-spk"> <span class="speaker">Teter 先生.</span> <span class="hl-y">據我所知沒有任何計畫。我不知道。您得問董事會。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 我要把時間交給 [法律顧問] 先生。我不認為——我想您，你知道，已經充分回答了當時沒有計畫。謝謝。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 謝謝您，長官。</p>
+<p class="stage-dir block-card block-stage">由 [少數黨法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，為了把握時間，我想快速問幾個關於您今天證詞的非常初步的問題。除了您的律師之外，您還與誰討論過您今天證詞的實質內容？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 除了我的律師之外？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您有與董事會討論過嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您有與黃先生討論過嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您有與 Nvidia 其他任何員工討論過嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我的證詞嗎？沒有。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您有與白宮的任何人談過您今天的證詞嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您或您的律師是否收到白宮關於您今天證詞的任何指示？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">據我了解他們有收到。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您的律師收到了白宮的指示？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">是的。據我了解他們收到了一項與行政特權（executive privilege）有關的指示。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 該指示的實質內容是什麼？您有——抱歉。讓我換個方式問。您今天有隨身攜帶該指示的複本嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有。我的了解是，大意上它並不會真正禁止我作證。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 抱歉，長官，我不是要問大意。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 我們可以暫停計時並脫離紀錄一下嗎？</p>
+<p class="stage-dir block-card block-stage">[脫離紀錄討論。]</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 我們回到紀錄上。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，您知道白宮發給貴方律師一份指示，對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我知道他們發了一份，沒錯。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那份指示是否提醒您在今天回答問題時要審慎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我沒讀過它，所以——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您沒有——抱歉，長官，您沒有讀過白宮發來的指示？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我的律師告訴我這件事，我的了解是它不會以任何方式禁止我作證。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那他們發那份指示的用意是什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不知道。您得去問他們。我不知道他們為什麼這麼做。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 謝謝。我相信我們會去問的。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 我只想為紀錄註明，剛才休息時，我確實請律師向委員會提供那份指示的複本。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，您是否曾與董事會或黃先生談過，Nvidia 是否會放棄律師—當事人特權（attorney-client privilege）以讓您今天充分陳述？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不——我想我沒有跟他們談過這件事。我不預期會有很多特權問題，但這取決於您問什麼。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Nvidia 會如何放棄特權以讓您自由作證？抱歉，那是黃先生個人可以做的決定，還是董事會集體的決定？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我相信必須由董事會來做。我不認為黃先生可以做。我知道我不能做。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 如果有某些議題您今天因律師—當事人特權而無法作證，您是否承諾與董事會談談，看他們是否允許您在日後就該議題作證？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我很樂意進行那樣的對話。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 謝謝。事先致歉，針對上一輪——以及您上一小時的回答——我會稍微跳著追問一些問題。有一件事引起我的注意，您說——我想確認這是否正確——您在某個時間點得知黃先生與 <span class="hl-p">Jay Puri</span> 一同會見了 <span class="hl-p">Megaspeed</span> 的律師。是否正確？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我得知他我想是跟他們通了電話。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 他在沒有您在場的情況下與另一家公司的律師會面，這不尋常嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 他在沒有我在場的情況下與任何人見面都不尋常。他——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但 specifically 是律師，長官。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我真的不知道。很多事情他都不會——不會帶我進去或帶我一起去，所以我並不——那沒讓我太意外。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您有問他那通電話討論了什麼嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我沒有問他討論了什麼。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您提到，當您發現新加坡和 BIS 在調查 Megaspeed 時，您聯繫了 BIS 問了一些問題，並了解 Nvidia 是否能提供任何資訊。這是您今天的證詞嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我聯繫了 <span class="hl-p">Kessler 次長</span>。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對。而且有一個問題是您是否代表 Megaspeed 這麼做的，我相信您的證詞是您不覺得自己是代表 Megaspeed 做的。對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我覺得我是代表 Nvidia 做的。Nvidia 是我的當事人。千真萬確。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對。是的，長官。我想那——那與問題是不同的回答。Megaspeed 有沒有要求您——您可能覺得自己是代表 Nvidia 做的，但 Megaspeed 還是有要求您打那通電話嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不知道他們是否要求我打那通電話。這是——我想他們想要——我的感覺是他們想要——他們想看看事情是否能解決。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以，長官——</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不記得他們說過——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以，長官，在您打那通電話給 BIS、給 Kessler 先生之前，他們先聯繫了您？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不是。順序是先有黃先生與 Puri 先生、Teh 先生以及 Megaspeed 律師和 Huang 女士的溝通。然後在那之後——我想在那之後我跟 Megaspeed 的律師談了，然後在那之後我聯繫了 Kessler 次長。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以正是在那次與 Megaspeed 律師的對話中，他們提出某種可能性或希望，認為 Nvidia 或許能協助解決 Huang 女士的處境。是否準確？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想他們不高興，他們基本上想知道我們能查出什麼。我想知道的是我能查出什麼、發生了什麼事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您也提到，在確保盡職調查或特別是 Megaspeed 的合規方面，我想您提到 Megaspeed 對 Nvidia 來說不是特別大的客戶，所以會是由——我想您的原話是，引述，「層級較低的人（more junior people）」。對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我指的是 WWFO 裡誰會審查他們，我腦中第一個冒出來的名字是高層的名字，但我想底下低一兩階的人在做那些基礎的查核工作。所以我那句話的意思是這樣。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那麼對於較大的公司，會由層級較高的人處理盡職調查，還是通常會是同一個團隊？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，對於重要客戶，你會預期業務端認識他們，你知道，知道他們是誰，對他們有掌握；當我接到那通聯繫時，我大概就是這樣理解的——雖然我認為 Megaspeed 不是一家龐大的公司，但顯然業務高層知道他們、也認識他們。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Nvidia，您——您對 Nvidia 有多少外國客戶有一個粗略估計嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 數量非常龐大。如果您算的是客戶——在我腦海裡，當您說「客戶」時，我想的是客戶、那些客戶。您得記住，我們的直接客戶是像 <span class="hl-p">HP、Dell</span> 這樣的公司，沒那麼多，還有大型美國 CSP，但他們接著製造伺服器並賣給下游客戶。所以如果您把整個 Nvidia 合作夥伴網路或「客戶的客戶」算進去，那就非常多了。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 相當龐大，是的。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 據您的回憶，是否曾有其他案例是這些 Nvidia 合作夥伴之一的員工遭到當地執法/主管機關訊問，並引起您的注意？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想不起來有過。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以這次 Huang 女士的 Megaspeed 情況，是您在該公司經驗中第一次有 Nvidia 合作夥伴遭到當地當局訊問？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，可能還有其他 Nvidia 合作夥伴因各種事情遭到當地當局訊問，但這是我第一次被告知這件事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 既然這不尋常，那麼，是不是因為這樣，才付出那麼大努力去溝通——第一，與合作夥伴溝通，然後與商務部溝通？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，<span class="hl-g">NCP 計畫</span>當時才剛起步，那是一項重要的長期努力，試圖建立一個小型區域雲端生態系，能取代大型美國 CSP 並協助 Nvidia 成長。因此，依我看法，確保 NCP 生態系感到安心、能夠繼續做生意很重要。當你看到早期的 NCP 因某種可能與我們有關的事被帶去訊問，我肯定想弄清楚發生了什麼事，以及我們能否提供資訊或取得資訊，無論哪種方式來釐清狀況。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想稍微談談您與多數黨法律顧問討論的「禁止銷售」列入時間線。您說，當——我想您說的是 <span class="hl-c">2025 年 10 月刊出的《紐約時報》文章</span>，那是您第一次得知 Megaspeed 可能存在晶片轉運疑慮。對嗎？抱歉。那是第一次在媒體上被報導。對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。據我所知是第一次在媒體上被報導。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對。但您在那之前就知道了吧，對吧，知道 BIS 和新加坡當局的調查？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們正在透過進行裝運後查核來對他們展開自己的晶片轉運調查，而且我知道新加坡拘留了她但不太確定原因，我也知道——嗯，我其實也不知道 BIS 在做什麼，只知道 BIS 在做某件事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對。但直到那篇《紐約時報》報導刊出後，您才把或 Megaspeed——您才支持把 Megaspeed 列入禁止銷售名單？</p>
+<p class="block-card block-a"> <span class="qa-a">答</span> 我沒有——我不記得。我們可能更早就有。我只是不記得了，但確實讓我十月想封鎖他們的，是我們的人試圖在馬來西亞設施進行檢查時，無法做他們需要做的事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那是因為當時同時有一項馬來西亞的調查正在進行。對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，他們是這麼被告知的。至於馬來西亞的調查，我們後來拿到了馬來西亞政府的證明，證明一切都在那裡，但我想我們也回去確認了同樣的事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是的。有一件事讓我有點困惑，您說當一家公司被放上禁止銷售名單時，那不是永久禁令，他們可以離開名單。對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 有可能，因為那份名單只是一份名單——我想在理論上就像美國的實體清單。美國可以把某人放上去，也可以把他們拿下來。所以我那句話的意思是，把某人放上去之所以沒關係，是因為你以後可能會得到更多資訊。不一定就是死刑。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對。其實，我想死刑對我下一個問題來說是個很好的比喻。Nvidia 晶片是——我想您會同意——對像 Megaspeed 這樣的新興雲端供應商來說是世界上最好的。他們部分業務就是能提供來自像 Nvidia Blackwell 這類晶片的算力，對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的，沒錯。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以——所以如果像 Megaspeed 這樣以那為核心業務的公司，再也無法買到世界上最好的晶片，那在某種程度上對那樣的公司來說就是致命一擊，對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，在這個案例中不一定，因為當我們做檢查時，我們看到他們的 <span class="hl-g">Hopper</span> 產品已經上線運作。並非所有的 <span class="hl-g">Blackwell</span> 產品都已經上線運作。他們還在——他們說他們還需要完成那些部署。所以當時我看來，他們還有——他們還有一些工作要做，所以我預期他們反正也不會需要再訂購太多。我們把他們列入封鎖，然後我們——然後我們就不再賣任何東西給他們，我想唯一回頭提出的需求是他們申請一些 <span class="hl-g">RMA 維修與替換零件</span>，那是我們只在商務部說可以之後才出貨的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以 Nvidia 內部確實有這些疑慮，促使 Nvidia 對 Megaspeed 資料中心進行自己的調查與查核，對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們知道媒體對轉運和 Megaspeed 有質疑。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 還有來自 BIS 和新加坡方面的質疑。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 他們沒有向我們問過——新加坡人完全沒有跟我們談過這件事。是我聯繫他們的。他們對這件事一無所知，就這樣。BIS 在 '24 年曾跟我們要過像是紀錄之類的東西。在 '25 年，我想 BIS 沒有針對 Megaspeed 要求什麼。我們主動提出，然後我們做了——做了我們自己的查核。我們做自己的查核是因為我們想把事情查個水落石出，找出答案是什麼。GPU 在那裡還是不在那裡？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對。而在那項調查中您斷定、Nvidia 斷定 GPU 就在 Megaspeed——您知道，大致上，我想您說過您無法 100% 確定，但您有很高的——有很高可能性所有的 GPU 都在它們該在的地方，對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 情況相當不錯。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 對。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 並不令人擔憂。相當讓人安心。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那麼在那個時間點，一旦他們通過那次查核，您有沒有把 Megaspeed 從封鎖名單上移除？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我們沒有。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 為什麼沒有？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，有幾個原因。一個是，我記不得確切的時間線。我們把檢查報告給了 BIS，某個時候我跟 BIS 談了維修與替換的事。我說除非你們說可以，否則我什麼都不想給他們，我說他們想要一些維修。產品故障時，客戶是一對一更換，運作方式就是這樣。那是保固。他們想這麼做。我記得我跟 BIS 說，嘿，我不——除非你們說可以，否則我們連保固下的 RMA 都不想出貨，那情況持續了一陣子。同時，我們也建立了 <span class="hl-g">Fleet Intelligence</span>，這個程式讓人們能以安全的方式盤點他們的 GPU，它能讓像 Megaspeed 這樣的 NCP 基本上只要按一個按鈕，你知道，就能完成這份盤點，再分享給 BIS，BIS 就會知道，好，一切都在這裡。這是一個安全的流程。所以我希望他們使用那個。於是我們——思考邏輯裡還有另一件事，像是，等 BIS 沒問題再說，等他們裝好 Fleet Intelligence 並具備所有那些條件再說，如果他們還想要更多，那我們再考慮把他們從名單上拿下來。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您有沒有把這些事情——他們要從名單上下來必須發生的所有事——告知 Megaspeed？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們沒有跟他們談我們與，你知道，BIS 的對話狀態，或者——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但他們曾要求您代表他們這麼做，對吧？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我當時不會把 BIS 在做的事的狀態透露給他們。我們不會跟 Megaspeed 談那些。我確實告訴過他們——或者我們的業務端告訴過他們——他們應該使用 Fleet Intelligence，而那個——那個流程花了一段時間。他們試了，來來回回折騰了一番，以至於他們從未真正讓我們滿意說他們已經跑起來了。所以我希望保住維持封鎖的籌碼，也等 BIS 說（如果會說的話）可以再說。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以您之前說，在您打電話給 BIS 和 Kessler 次長之前，您曾與 Megaspeed 的律師談過。在您與 BIS 對話之後，您有沒有回頭找 Megaspeed 的律師並給出——是否有過對話？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想我們——我不記得確切情形，但我相信我們跟他們的律師談過並說——我不知道，因為我相信 Kessler 次長說了類似他對這件事一無所知的話，那沒關係。所以我猜我們向他們傳達了，我們其實不知道發生了什麼事，我們會看看能否提供其他資訊，但沒有太多還能做的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。謝謝您，長官。我想回到一些關於 Nvidia 內部如何培訓合規人員的背景性問題。您說全球合規——是什麼來著——團隊裡大約有 55 位同仁？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 它叫做全球貿易合規團隊（global trade compliance team）。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 抱歉，全球貿易合規，是的。當新員工加入全球貿易合規團隊時，他們會接受什麼樣的培訓？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 所有員工，不只是全球貿易合規員工，都會接受出口管制培訓。有一份簡報。我想那是員工入職流程的一部分。我得再確認。我收過有人抱怨說，為什麼我得學這個，因為我的工作跟出口管制沒有交集。所以每個人都要上。然後出口——全球貿易團隊會為全球外勤營運和相關人員做定期培訓。至於加入 GTC 團隊、全球貿易合規團隊的人員會接受什麼培訓，那真的取決於他們的角色是什麼。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 團隊裡有哪些不同的角色？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯。有層級較高的人，會是負責監督的律師，然後有做更特定任務的人，例如審查軍事最終用戶（military end user）、軍事情報最終用戶。<span class="hl-p">Papendorf 女士</span>會更清楚，不過——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 抱歉，那是誰？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 她現在主管全球貿易合規團隊。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 她的名字是什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-p">Amy Papendorf</span>。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。抱歉打斷您。請說。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 所以我們有許多律師與專業人員，有些人是系統專家。我們有用於追蹤訂單並允許訂單出貨的電腦系統，它們很複雜。我不會用。有專職的專業人員使用那些系統，知道如何——他們是知道如何設定封鎖和處理這一切的人。所以他們會接受——接受系統培訓，那有點深奧難懂。有人懂關稅與稅費，他們是那方面的專家。這是因為有全球貿易合規以及許多不同的事物。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 當然。謝謝。針對這些不同的角色，有沒有——Nvidia 是否有關於這些工作應如何執行的書面指引與政策？</p>
+<p class="block-card block-plain"> <span class="stage-dir">[上午 11:17]</span></p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道。我得回去向 Amy 的團隊查核。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以合規可能只是臨機應變（ad hoc）？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我不會說它是臨機應變。您問的是針對各角色是否有特定的文件。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那人們怎麼知道他們該做什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，在全球貿易合規團隊裡，Amy 會指示每個人她要他們做什麼、如何操作系統。那是——隨著時間累積建立起來的。每個人會根據那些指示知道該做什麼，而不是只有一份文件。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 長官，我以前在行政部門國務院當律師時，我——你知道，我的職責與責任有非常明確的職務說明書。每一位聯邦政府員工都有一份關於其職責與責任的職務說明書。您是在告訴我，合規團隊的員工沒有關於職責與責任的明確職務說明書嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 喔，我想大概有職責與責任的職務說明書。我可能誤解您的問題了。我以為您問的是有沒有——像是列出如何操作的——像是每個工作的操作手冊。不過，是的，不同員工有不同的職責，而且都有劃分與說明。他們每個人——他們確實各自有一套特定的角色、責任與職責。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 當然。但您不確定是否有適用於每個角色的操作手冊？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我就是不知道。可能有。我得——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想我們一直繞回來的問題之一，就是「紅色警示（red flags）」這個概念，你知道，像是當客戶出現紅色警示時。對我來說，這似乎是應該有一份文件寫明：在對新客戶做盡職調查時要考量的紅色警示在這裡。您知不知道是否存在這樣一份文件，列出一些常見要注意的事項？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們確實有那樣的東西。我們確實有紅色警示培訓，我相信是 Papendorf 女士給全球外勤營運團隊的。我們肯定有那項培訓。我們肯定有那個流程。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您熟悉那份紅色警示清單嗎？您知道清單上有哪些紅色警示嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我看過。我沒背下來。我想——我想那來自商務部，也許我們做了一些微調與調整。在宏觀層面上，我看待它就像是一些相當符合常識的原則。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是的。長官，如果一家公司在登記地址沒有實體存在，那會是清單上的紅色警示嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不一定。這取決於那是什麼地址、應該是什麼用途、他們還有哪些其他地址。得看那是什麼情況。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 如果找不到你們其中一位客戶的辦公室地址，那會是紅色警示嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 如果找不到地址，你當然會想——嗯，這完全取決於你在流程中的哪個階段。但如果你在找地址卻找不到，我想我得問，為什麼找不到？我們是否——如果這應該是我們的客戶，全球外勤營運試圖把他們拉進來時，他們有給我們地址嗎？像是，我想弄清楚是誰在找、什麼時候找。這真的很難一概而論。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 作為盡職調查流程的一部分，Nvidia 是否會定期或通常親自前往客戶所在地進行交流？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 在會發生的範圍內，我認為主要會是全球外勤營運一開始與客戶接觸的時候，對吧？全球外勤營運的目標，是找到可行、有實質業務、能成為 Nvidia 合作夥伴或「客戶的客戶」的企業。我想為了做到這點，他們必須讓自己確信這些公司名副其實。我預期他們會與——他們會在客戶活動及其他場合與客戶見面。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 這是否——您提到了使用 Akin Gump。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯哼。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Akin Gump 是為 Nvidia 所有客戶執行盡職調查，還是只針對特定客戶？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> Akin Gump 在出口管制領域為我們提供各種服務。其中之一，如今，是提供<span class="hl-g">法律意見書（opinion of counsel）</span>，並向潛在的 NCP 取得他們所需的任何資訊。所以，如果我們想——我想我們正在這麼做——我們首先且最優先在東南亞推動這件事。至於 NCP，如果他們想在東南亞被納入，我們的一項要求就是由 Akin Gump 出具法律意見書，證明他們是一家獲授權且有能力接收 Nvidia GPU 的公司。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Akin Gump 有沒有就 Megaspeed 提供法律意見書？</p>
+<p class="block-card block-spk"><span class="speaker">Smith 先生.</span> 您不能涉及特權問題。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 我不是要問那份意見的具體內容。我只想知道 Akin Gump 是否對 Megaspeed 做過盡職調查。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我相信他們沒有。</span></p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以那項盡職調查是由 Nvidia 內部處理的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我——我相信是的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您剛才提到一份報告。所以 Nvidia 在對 Megaspeed 有疑慮時進行了後續調查，然後向 BIS 提供了——我想您說的是「報告（reports）」，給了報告——關於那些檢查的報告。是否準確？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，這取決於您用「報告」這個詞的意思。我們把資訊提供給 BIS——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是否——</p>
+<p class="block-card block-a"><span class="qa-a">答</span> ——所以——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 抱歉，長官。在調查或檢查結束時，是否會撰寫正式報告？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有，我們本身沒有正式報告，就像一份獨立的新文件那樣。我們有數據，我們有比對結果，我們有照片，我們有一些概括性說明，還有我們——查核所發現的內容。這就是我們提供給——那些資訊就是我們提供給 BIS 的。據我所知，我們沒有另寫一份獨立報告寄給他們。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Nvidia 是否願意與這些委員會分享提供給 BIS 的資訊？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我會跟公司裡的律師談談，我沒有反對意見。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 最後一個問題。然後，長官，我就可以把時間交給您。您提到，有時候如果出現紅色警示——我不知道——讓您——我想您用的詞是「不自在（uncomfortable）」——讓您覺得不自在，但並不違法，那麼 Nvidia 與該客戶的業務可能還是會推進，即便那讓您覺得不自在。對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不。我沒說「紅色警示」。我說的是某種我只是——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 覺得不太對勁？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，某種你可能會說「你們真的想跟這些人做生意嗎？」的事。那可能是某種只是——我不想——我在紀錄上——我不想說任何會貶損任何人的話。但有時候有些完全合法、合規的業務，在許多人看來完全恰當，但可能有爭議，或者基於某種原因你就是覺得與之往來不好。在那些情況下，就出口管制而言那不是紅色警示。那比較像是，你們真的想跟這些人做生意嗎？在那種情況下，我會聯繫業務端，在那個假設情境下說：「我們真的想做這筆生意嗎？」你面臨的問題是，如果你拒絕跟人做生意，他們隨時可以回過頭來說：「喔，你在市場上有很大地位，這是反競爭。」我們沒有像其他一些公司那樣的餘裕，所以我們也有那種制衡力量。但那就是我的意思。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是的，長官。那些公司裡——同樣的，不是要問特定公司名稱——是否有一些讓您覺得不自在做生意的公司在東南亞？只要回答「是」或「否」。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有。我只是在舉一個一般性的概念，說明我的思考流程是如何運作的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以東南亞從來沒有任何客戶讓您覺得不自在？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 除了一想到，你知道，顯然當我們封鎖 Megaspeed 時，就是該封鎖 Megaspeed 的時候了。以當時的處境來說，我那時不自在。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但當你們最初開始與 Megaspeed 做生意時，您對此感到自在？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> Nvidia 開始與 Megaspeed 做生意時，我不認識 Megaspeed。我認識 Megaspeed——或知道 Megaspeed——是在透過 Jensen、Jay 和 Raymond 牽線之後，他們都是相當高層的人，看來他們對 Megaspeed 感到自在，我想這也給了我一些安心，因為是他們聯繫談這件事的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。謝謝。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 是的，讓我——鑑於我們所剩時間不多，我只想問您幾個問題，我想我們可以得到一些「是」或「否」的回答。您知道，在您擔任，你知道，總法律顧問的職務上，您會與政府機構接觸嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 時常會。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 是的。您知道，我指的是，你知道，包括執法機關、情報界，以及例如商務部。是嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。在您擔任——您知道，擔任總法律顧問的職責範圍內，您是否曾與以下官員交談：美國總統？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我與他交談過一次。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那是透過電話、電子郵件還是簡訊，還是當面？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-c">是在 2025 年 12 月白宮的一場會議中。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。那副總統呢？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我與副總統交談過一次。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那是在哪裡，或者是什麼時候——以及是什麼時候？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 那是在副總統辦公室。嗯。我不記得是什麼時候。也許某個時候——我不知道。我不知道。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。那商務部長呢？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我跟他說過幾次話，當面見過他少數幾次。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 透過電話跟他說過話嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 大概三次。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 電子郵件？簡訊？Signal？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 也許——跟 <span class="hl-p">Lutnick 部長</span>，非常少。我記得傳過一次簡訊給他，是一則友善的簡訊，但我不——</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。因為我在趕時間，我可能會再追問，因為我想知道其中一些的背景。但我需要知道國務卿。您跟他談過話嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-p">Rubio 國務卿</span>，我從未跟他談過話。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。那司法部長呢？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我從未跟司法部長談過話。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那 FBI 的任何人呢？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> FBI——我跟 FBI 探員談過很多次，沒有——都與不同種類的事情有關，不是這件事。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 我會深入——我時間到了，但在下一輪，你知道，再談談其中一些實質內容。那 Kessler 次長呢？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我跟 Kessler 次長談過話，是的。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 經常嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 沒那麼常。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 透過電話、電子郵件、簡訊，還是當面？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 通常是透過電話。我肯定有一次在他的辦公室或他的辦公處所當面見過他。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 讓我再問一個。我這裡只剩 35 秒。那 <span class="hl-p">David Sacks</span> 呢，AI 特別顧問。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的，我跟 David Sacks 談過話。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 經常嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 沒那麼常。在本屆政府之前我不認識他，而且我有好一陣子沒跟他談過了。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那麼那些您寄信的人，您會保留他們的電子郵件或那些郵件的複本嗎？或者那些您交談的人，您會記錄那些通話或類似的關聯紀錄嗎？或者您會保留簡訊串嗎？在這方面您有保留什麼嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我有的東西都會——我應該都還在。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 所以您不刪除任何東西？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我想我的電子郵件全都被永久保留（permanent hold）。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。我時間到了。我們下一輪再追蹤。謝謝。</p>
+<p class="stage-dir block-card block-stage">[休會。]</p>
+</section>
+<!-- SECTION 5: ROUND 2 MAJORITY (PAGES 61-86) -->
+<section id="sec-r2-maj">
+<h3 class="sec-title">05. 第二輪質詢（多數黨）：對中風險、反情報與 H200 談判</h3>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 我們回到紀錄上。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，您先前提到您主管——您是總法律顧問。您是否監督政府事務（government affairs）或政府關係職能？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">政府事務職能以前是隸屬於我。現在 Andrews 先生直接向 Jensen 匯報。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那在您底下隸屬了多久？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 在我任職的大多數時間裡，大部分時間都是；我們聘請了 <span class="hl-p">Bruce Andrews</span> 擔任新的<span class="hl-g">對外事務長（chief external affairs officer）</span>並接手那塊，就在——<span class="hl-c">我想他是六月來的</span>——然後在他逐步接任時，我會與他合作。自從他加入後我就沒再回過華盛頓特區。但在那之前的絕大多數時間，它都隸屬於我。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 因此，可以公允地說，在 2026 年 6 月之前是由您負責政府事務職能嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我向來不喜歡那樣說。<span class="hl-p">Ned Finkle</span> 是政府事務副總裁，我認為是由他負責。我監督它；它向我匯報。就像我稍早說的，我是那種——骨子裡是律師，而不是骨子裡是做政府事務的人。但因為它向我匯報，而且從 '22、'23、'24 年開始出現許多關於政策的疑問，我最後也參與了其中一些事務。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但我想，這是否意味著您擁有最終決策權——我的意思是，在 Jensen 之後，您對政策議題以及 Nvidia 在這些議題上的立場擁有最終決策權？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我會說 Jensen 是最終的政策制定者，且相當深入地主導我們的方向，然後我們會試著遵照他的指示與帶領，來決定他希望我們的政策立場是什麼。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您可以舉一個例子嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 舉例來說，<span class="hl-g">H200</span>。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您可以再多說明一點嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 當然。黃先生非常相信，在中國市場競爭用的不是 Nvidia 最好的產品，而是已經推出一陣子的產品，以此與華為競爭。<span class="hl-y">因此他做了決定，我們應該尋求政府批准，看看他們是否會核發 H200 的許可證——這是在 '25 年 12 月——好讓我們能在那裡與華為競爭。</span>所以，是的，這就是他做出的決定以及他推動的政策的一個例子。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，在所有這些領域中，因為您監督一連串領域，從法務、合規到政府事務——按百分比來說，您會說哪一項職能佔了您與黃先生對話的最大宗？這個問題合理嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。並沒有單一哪一項佔了我與黃先生對話的最大宗。我會說，對他和我而言，這真的——不涉及特權——範圍很廣。所以我們會談反壟斷；我們會談他想做的交易；我們會談智財權。我們也會談政府事務的事。我們會談人事勞動。我們會談各種各樣的事。我想他把我看作——嗯，我不能說他怎麼看我。但我的感覺是，他把我看作任何法律事務的首席諮詢對象（go-to guy）。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 或者是與法律相近的事，比如政府事務之類的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒錯，我是說，與法律相近的、政府事務。他會問——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 商務部／商務議題？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想他問我這件事比過去問 Finkle 先生多。我——我期望並希望未來他能繼續與 Andrews 先生在這方面密切合作。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您會說他對您所做的決定——在政策與倡議方面針對政府、針對國會以及廣義的決策者和行政部門所做的重大方向決定——相當清楚嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的，我會這麼說。但講清楚一點，關於——的枝微末節——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 嗯哼。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> ——某項不同的，比方說，NDAA 修正案或類似的東西，我可能甚至不知道，更別說他知道了。至於他試圖達成的宏觀概念，那他肯定是在主導的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 還有——抱歉——當您在 2026 年 6 月交出政府事務職能時，那裡面有多少人？</p>
+<p class="block-card block-a"> <span class="qa-a">答</span> 我不知道 '26 年 6 月時那裡有多少人。我知道 Andrews 先生自那之後聘用了不少人，招募做得很好，但我不清楚數字。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 估計呢？像是，有幾百人嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 沒有幾百人。我們非常小——非常、非常小——跟 Microsoft 和 Facebook 和那些其他公——Google 比起來。他們的政府事務人員比我們多得多。我們非常小。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我們談了對美國政府的政府事務，但你們是否也有一個負責中國政府事務的團隊？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們有，但超級小。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，那麼，轉向廣義的中國市場這個不同話題，Nvidia 是否認為中華人民共和國是高風險營運環境？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想這取決於您對「高風險營運環境」的定義。<span class="hl-y">它的風險比美國高得多；這點千真萬確。</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但我想，我們拿比利時跟中國比。您會說它們是相似的營運環境嗎？非常不同？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 它們一點也不相似。非常不同。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 為什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，比利時，我的意思是，顯然它在歐盟（EC）裡。它只是——據我所知，它們在任何方面、任何形式或任何程度上，都不是對美國企業或美國不利的。我想中國的情況非常不同。超級複雜的國家。競爭非常激烈。不同的政府體制。所以這——這——對我來說，它們無法相提並論。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 順著這一點追問，從在中國做生意的這個概念的宏觀角度來看，會——您提到在法律議題上您會是公司裡的首席諮詢對象。對嗎？</p>
+<p class="block-card block-spk"> <span class="speaker">Teter 先生.</span> 當然，我想——我也許無法回答該議題，但他們至少會來找我做初步判斷或當作彙整窗口（clearinghouse）。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。那麼，如果是安全相關的事，例如發生非法活動，或者你們成為某個情報機構或類似單位的目標，也會由您負責處理嗎？會經過您嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 不。那通常會經過我們的安全團隊。所以，今天，它是由一位叫 <span class="hl-p">Sasa</span> 的人負責。以前是由 <span class="hl-p">David Reber</span> 負責。他——David 是 CIA 校友，我想人們會就那方面聯繫安全團隊。不過過去有時 FBI 會聯繫我，提供某種警告或威脅通報。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 那麼 Nvidia 是否曾成為例如中國情報機構的目標？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不——我不知道我們是否曾成為除駭客攻擊以外任何事物的目標。我知道 Nvidia 的網路安全人員談過<span class="hl-y">民族國家駭客（nation-state hackers）、民族國家行為者試圖駭入 Nvidia 的系統</span>。那些事時常發生。我不知道我們是否曾成為其他事物的目標。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。那麼，在安全規範或基於智財相關疑慮或反情報這類事情的應對互動上，您在 Nvidia 有沒有接受過任何培訓？在公司裡，您有沒有任何——我之所以問這個，是因為多年前，我們的前 FBI 局長 <span class="hl-p">Christopher Wray</span> 曾非常直言不諱地指出矽谷是中國間諜活動的主要目標，基本上他說他們在矽谷每天開立兩件案子，他對這個規模感到震驚。您熟悉這件事嗎？</p>
+<p class="block-card block-spk"> <span class="speaker">Teter 先生.</span> 我不熟悉 Christopher Wray 說的話。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 所以 FBI——你知道，這讓我驚訝，因為你們擁有最高端的技術，那項技術我相信您知道<span class="hl-g">國安部</span>——您知道<span class="hl-g">國家安全部（Ministry of State Security）</span>嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 行政國家安全——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 安全部，一個中國機構？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 不知道。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 不知道？好。矽谷價值最高、擁有最敏感技術的公司，而您不知道 FBI 對矽谷發生的事非常公開的警告，這讓我驚訝。這應該讓我驚訝嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道您該不該驚訝。我只是——我不記得 Christopher Wray 的聲明，而且今天坐在這裡，我想不起來 FBI 曾跟我們談過那件事。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 如果你們成為目標，您會擔心嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 肯定會。如果我們成為目標，我們會想採取步驟試圖保護我們的人，首先是我們的員工，然後是我們的智財權、我們的技術、我們的公司。當然，當我們保護那些時，我們也在保護，你知道，更大的公益。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 但除了駭客攻擊之外，您不認為你們曾成為任何目標？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 喔，我不知道。我們可能曾是。我只是——我沒看過——沒人告訴我我們曾被鎖定，或我們會如何被鎖定。我沒看過。但——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> ——我不否認那可能發生過。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> <span class="hl-y">您認為黃仁勳（Jensen Huang）在與 Alice Huang 的關係中是否被鎖定/滲透（targeted）？</span></p>
+<p class="block-card block-spk"> <span class="speaker">Teter 先生.</span> 我不知道，我希望那就是 <span class="hl-g">Wachtell</span> 調查會查出來的事。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 哪一個調查？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">Wachtell。那是董事會聘請的事務所。董事會正在進行獨立調查。我們啟動了——或董事會是在我們得知 Alice Huang 關係的一兩天內啟動的。</span>所以他們在處理這件事。我會假設其中一部分會是試圖查明她是否與任何中國政府機構合作。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 董事會是否有制定任何反情報規範，或以某種方式緩解 Nvidia 技術風險或來自外國實體威脅的規範？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 所以，除了網路安全計畫之外——我認為那相當健全——如果您談的是針對人力特工、人力行動者（就像外界對 Huang 女士的揣測那樣）的計畫，我們有，你知道，來自人資團隊或安全團隊的一些基本培訓，內容是：去這個地區或那個地區要小心；如果去這裡或那裡，帶備用機（loaner）而不是你平常的筆電。我去中國時——我想上次是 <span class="hl-c">6 年前</span>——我帶了，你知道，備用機和不同的手機之類的。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 黃先生說他帶自己的手機、自己的科技裝置，這讓您感到意外嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 也許有一點。很多其他員工不會。現在，特別是——我想這取決於你裝置裡有什麼。你不能——工程師，如果筆電裡有程式碼，如果你有非常敏感的東西，據我經驗並聽說的情況，他們相當謹慎。他們會帶備用機，做那些事。我不知道 Jensen 當時怎麼想的，或者——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您是否知道他曾經擁有國家安全許可（national security clearance）？</p>
+<p class="block-card block-spk"> <span class="speaker">Teter 先生.</span> 我聽說過。我聽說過他有過國家安全許可，或——我不知道正確術語是什麼，但我聽說他曾經有過與 <span class="hl-g">DOE</span> 有關的許可。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。您是否熟悉規範中國公民——無論他們在世界何處——對中國共產黨義務的<span class="hl-g">中國國家安全法</span>？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我聽過別人描述，但我沒有具體讀過。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。不過您知道這件事，也知道這在對——施加槓桿壓力方面的重要性——</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> ——對中國公民。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 如果您說的「安全法」是指有一條——我聽說的法律是——有一條法律說中國公民需要與黨或政府合作。這大概就是我所了解的全部。基於這一點，概念就是，好吧，這意味著這些人有義務支持那個政府。是這樣嗎——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 是的，無論政府要求什麼。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 對。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 而在這個國家，如您所知，你知道，我們有權利，非常不同——</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 非常不同。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 對。您是什麼時候發現 Alice Huang 是中國公民的？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我發現那件事，顯然是在我第一次聽說她之後。<span class="hl-y">我發現她有香港居留權/身分。在 '25 年某個時候。</span>在那之後某個時候——是的，大概那時。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。那您是什麼時候得知他們之間存在超越業務關係的關係？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">《金融時報（Financial Times）》那篇報導的星期五晚上——在——什麼時候？是不是已經十一月了？2026 年。嗯哼。</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。沒問題。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 接續剛才的話題，問幾個簡短追問。您提到安全部門由——以前由一位 David 領導，現在由 Sasa 領導。安全部門是向您匯報嗎？還是直接向黃先生負責？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 不，它不是向我匯報。很久以前曾經是，我設法把它移交出去了。我想它可能是向我們的財務長 Colette 匯報，而不是直接向黃先生。但老實說，我不百分之百確定。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您為什麼想卸下這塊？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 因為我是——就像我稍早說的，我是律師。所以，我剛加入時，實體安全團隊和行政安全團隊，他們都想跟我談他們的計畫。而我不是那方面的專家。我不懂。我加不上什麼價值。我所擁有的價值，其實純粹是提供法律建議並守好自己的本分。所以我跟其他高管層成員說，我們真的需要有人來管理安全團隊，那個人要有行政與管理背景、具備那套技能。所以這就是我們這麼做的原因。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 了解。那麼，回到 Moolenaar 主席剛才討論的問題，特別是中國，我想，從間諜活動的角度來看，你們是如何看待你們的中國營運？您知道，鑑於《國家安全法》可以強迫人們提供國家情報工作，在你們也有一家中國子公司——我假設那裡有僱用員工——的脈絡下，您如何看待這件事？你們如何管理那種風險？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">嗯，我們的核心智財權與我們所做事情的關鍵都在這裡，在美國，在聖塔克拉拉。我相信我們在中國所做的事在很大程度上是區隔或受限的，如果稱之為「皇冠上的明珠」，核心就在這裡，在美國，在聖塔克拉拉。</span>我要說，我們安全防護的一大關鍵——這聽起來可能違反直覺——是我們執行的速度。所以，非常快地，資訊在這家公司裡過時得超快，要把它們全部拼湊起來可能非常困難。我剛加入時，我是智財權訴訟律師，我想協助專利組合，把它建立起來，我想了解我們的技術，看看我們能用它做些什麼來更好地申請專利。我是總法律顧問，我卻費了九牛二虎之力才搞清楚什麼過時了、什麼是新的、事情如何拼湊在一起。我跟人聊。那真是個很難理清的大雜燴。所以，並非試圖淡化保守秘密的重要性，我只是想說我們推進得非常快，以至於我們發現今天手邊高度相關的許多東西，一年半後就不再是那樣了。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 了解。我想，具體談到出口管制與中國，你們如何評估諸如轉運風險、軍事最終用戶、潛在監控這類事情？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。所以，就對中國的出口管制而言，我想在我們看來，如果中國無法製造出有競爭力甚至有效的晶片，那會是另一個世界。因此你必須——從我們的角度來看，每當我們審視這件事時，我們都會說：「嗯，他們現在的能力如何？」如果他們的能力是零，我想我們看事情的角度可能會不同，因為那時你會說 GPU 或 CPU 或 NIC、DPU 會是真正的槓桿點。但我想從我們的觀點來看，當我們看中國時，我們看到<span class="hl-p">華為、寒武紀（Cambricon）、壁仞／天數（Iluvatar）、崑崙芯（Kunlunxin）、燧原（Enflame）</span>，所有那些公司——<span class="hl-p">平頭哥（T-Head）</span>——真的在成長，那是我們的一大擔憂。我們希望，在——在完全符合美國政府希望我們做的規範之內，如果可以的話，在我們遇到那些公司的地方與他們競爭。同樣地，你不希望——你絕對不希望 PRC 或任何地方的任何客戶把我們的產品用於被禁止的用途。在那方面，我們會，你知道，不只依賴<span class="hl-g">實體清單（Entity List）</span>，也依賴我們人員用來辨識軍事最終用戶與軍事最終用途的檢索與系統。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 我想 Mast 主席有個問題。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 謝謝。您稍早說的一件事是，您用了一個詞，說你們今天處理的事情多到「令人眼花撩亂（dizzying）」，你們接觸的地方、事物、系統或其他什麼東西數量之多。就在我們進行這場對話時，這句話又撞擊到我，特別是在談到<span class="hl-g">中國軍民融合</span>以及萬事萬物如何彼此牽連的對話中。所以我要問您的問題是：在 Nvidia 如何強化美國方面——確保我們在事物上領先，或在各方面強化我們的系統——或者反過來說，如果賣給錯誤的對象，如何威脅美國——無論是威脅我們的軍隊、我們的網路安全或任何其他方面——您最關切的是什麼？請稍微詳述一些我們可能沒意識到、卻會強化我們或威脅我們的「令人眼花撩亂」之事。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 在強化美國這方面，我想我們能為美國做的最好的事、我們能為保持領先做的最好的事，就是以極快的速度自我顛覆、超越自己創新，創造出跨越式的全新產品，然後像我們一貫所做的，首先且最優先在美國與我們的美國合作夥伴推出。我們這麼做是因為他們最了解我們。他們是對的人。這是我們的家園。我們熱愛美國，我們一直都先與他們合作。所以你給他們這個巨大的領先優勢，讓他們拿到最新、最好、最先進的產品，而且盡我們所能多給他們。我想，當我們這麼做時，如果我們能夠快速執行——這很難，但我們必須執行得非常快——那麼我想美國技術堆疊的組合是無可匹敵的。我不認為有人能擊敗它，我不認為有人能競爭，如果美國正在做它最擅長的事，也就是在國內釋放創新，不是魯莽地，而是盡可能快地創新。我想這就是我們致勝的地方。如果你回顧這家公司的歷史，它一直都在自我顛覆。Nvidia 不會造出一款產品然後就永遠榨乾它、賺取它的利潤。一代產品一推出，我們就已經準備好要用下一代顛覆它，甚至可能在上一代還沒賺夠錢之前。你還是會這麼做。所以我認為那一直以來——那部分對我來說很鼓舞人心。至於您在哪裡看到風險，那是個大得多——複雜得多的問題，這也是我個人有點在掙扎的地方。你絕對永遠不想看到任何美國通用型產品被用於不良用途。無論是 CPU、GPU——是什麼都無所謂——可能是記憶體——我不在乎——你不想看到它被用於不良用途。我們就是——我們不想要那樣。沒有人想要。同時，你也——至少我有——對像華為這樣比我們大得多、員工多得多的公司感到擔憂——</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我可以暫停您一下嗎？大多少？華為比 Nvidia 大多少？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-c">喔。我想他們至少有 13 萬、14 萬名員工，工程師。而我們總共 4 萬人。</span></p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 謝謝您。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 所以——而且他們有完整的端到端堆疊。我以前常開玩笑說，如果你去看華為——他們叫什麼來著——像是 Huawei Connect 主題演講，他們只是在抄襲 Jensen 兩年前做過的事。你知道，你看 Jensen 的主題演講和藍圖，然後你看華為的，就會覺得：「喔，就在那裡。」一模一樣。看到這樣一家公司並想到，「嘿，如果他們超越我們——如果他們超越我們，那我們就有麻煩了」，這可能會讓人有點卻步，因為現在 PRC 擁有最頂尖的技術。我的意思是，把位置對調一下。如果 Nvidia 的技術是由中國人設計的，我們不會喜歡那樣。所以我認為那種擔憂——如果華為和其他公司能超越我們——一直是在我們談論希望在像 PRC 這樣的市場競爭時的驅動力。我們永遠不希望我們的產品被用於不良目的。我想有時候這種立場的細微之處會被忽略。但我們從來不想把最好的先送到那裡——從來沒有，完全沒有。<span class="hl-y">事實上，總統在 2025 年 12 月那場會議上問 Jensen：「你是要請求把你最好的賣給中國嗎？」他說：「絕對不是。我不想那樣做。」</span>但他試圖用 H200 與他們、與華為競爭，在那個例子裡，尋找那種平衡——不是那種讓華為變得更大、更強、成為更大威脅的全面禁運，不是那樣的全面禁運，但也不要給他們最好的，並確保美國擁有致勝的優勢，讓我們能跑得盡可能快。我們大概就是用那種方式思考的。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 讓我用一句簡短評論作結。只是讓您知道，<span class="hl-y">黃先生昨天作證時說，雖然 Rubin 沒被提及，但 Blackwell 有被提及，他認為我們應該盡可能把每一顆 Blackwell 都賣進中國。</span>我相信我沒有曲解昨天的證詞。所以——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您知道，我想順著您關於創新的論點追問，我完全同意，保持領先、不讓他們追上的想法。不過我覺得很有趣，因為您提到了「智財權負責人（IP leader）」這個詞？您一直是智財權負責人嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 好。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 什麼？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不太確定——智財權負責人——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 智慧財產權，那屬於您的——</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 喔，是的。當然。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> ——管轄範圍？好。回到前 FBI 局長，你知道，我提到他在——他僅在矽谷就開立了 <span class="hl-c">2,000 件反情報案件</span>，每天開立兩件。他在 <span class="hl-c">2023 年 10 月</span>震驚到把<span class="hl-g">五眼聯盟情報機構（Five Eyes intelligence agencies）</span>首長帶到加州帕羅奧圖（Palo Alto），他在那裡說中國正對 AI 與量子運算進行<span class="hl-y">「全面性的智慧財產權竊取（wholesale intellectual property theft）」</span>。我想那應該會在您的雷達螢幕上。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。我——也許我看過。我不記得了。我得看看他在說什麼。我很樂意談談我們擁有的不同類型智財權。不過，是的，我得看看他在說什麼。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 是的。我的意思是，光從遠處看，似乎在國家安全智慧財產權保護方面真的很鬆懈。我理解，你知道，公司在努力創新新產品。但就像您提到的，你知道，華為的演講，你知道，他們做的事，抄襲 Jensen？看起來你們不只在演講上被抄襲，還為這類智財權竊取敞開了大門，最終造成國家安全風險。這讓我覺得——現在，你們離帕羅奧圖有多遠？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 非常近。非常近。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 所以，當我們合作的這些不同國家的情報機構首長聚在一起談論智財權竊取和安全議題時，我會以為您要嘛被徵詢過，要嘛受邀出席會議。您完全沒有參與嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不記得受邀參加那場活動。我要說，當我思考智財權竊取時，身為一名智財權訴訟律師——因為那是我很久以前做的事——我會從公開資訊的角度來想。如果您談的是專利、專利侵權，那都在外面公開著。如果您談的是營業秘密，那有點不同。如果您談的是取得 RTL——有太多不同的領域。對我們來說，我們許多技術，我幾乎會說，是攤在陽光下的。所以我們有——如果你想了解我們的產品做什麼、如何運作，甚至很多小細節，在開源函式庫裡都有，在我們的專利申請文件裡都有，在我們許多白皮書裡都有。我剛來時有點震驚，我們竟然公開了這麼多東西。我們這麼做是因為，第一，我們在建立生態系；第二，我們推進得很快。所以，如果 Wray 局長想跟我談智財權竊取，我很樂意聽，但我只想弄清楚，我們是否認為他們只是因為在模仿我們而侵犯我們的專利。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 是的。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 如果是那樣，那就沒什麼——很難做太多處置。還是是別的事？</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 是的。我想我的問題是——我理解如果政府要來找你們。但當您看到那些公開聲明和報導時，難道您不會有好奇心想去找他們，有點像您對 BIS 所做的那樣，就此進行溝通嗎？所以——</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，我在智財權方面看待中國競爭對手的慣常方式是——華為就是個好例子——他們抄襲藍圖，意思是他們抄襲要服務的產品或市場。所以他們仿製 DGX。但他們有自己與我們非常不同的架構。我想他們在他們的架構上創新，我們在我們的架構上創新，就像我們其實不在乎看他們在做什麼，因為那不符合我們的架構一樣，我不確定我們的架構對他們是不是有極高的價值。<span class="hl-y">但我明白您的重點。我們現在正在做的其中一件事，就是成立了新的全球情報／國家安全團隊（Global Intelligence/National Security team），您可能看過相關報導。我們聘請了一位來自情報界、資歷 30 年的高管。他正在建構這個我們稱為 GINS 的團隊，將在您現在描述的這些議題上全方位地為我們提供建議。</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 嗯，只是——最後一個——然後我把時間交回給您——<span class="hl-y">但 DeepSeek 不是建構在你們的架構上嗎？</span></p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我想最初的 DeepSeek 是在，是的，H200 上訓練的。</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。謝謝您。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 謝謝。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想回到 Mast 主席提出的一件事。他用了「軍民融合（military-civil fusion）」這個詞。您熟悉這個詞嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我熟悉。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您可以用您自己的話告訴我們您對此的看法嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，對我來說這有點模糊，但概念基本上是每個人都需要協助軍方。也就是每個民間企業都應該協助軍方、或能夠協助軍方、或願意協助軍方的那種觀念或感覺。大概是那個意思。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 如果我說核心目標是打破民營與軍工企業、研究機構與組織之間的壁壘，以建立軍事能力並最終發展出世界一流的軍隊，聽起來差不多嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。那是不同的、也許更優雅的說法。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，在那個框架下，您如何管理——舉例來說，一個客戶。一個客戶來找您說，我想買你們的晶片做一般用途的 AI 訓練或雲端，您怎麼知道他們沒有在客戶端打破壁壘，說，你知道，50% 的時間給商業業務，50% 的時間給解放軍（PLA）做訓練，比如目標鎖定之類的？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 您的問題是指，針對中國的客戶，比方說買 H200 的情況嗎？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是的，長官。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。是的。所以在那方面，我想至少我們的理念是，或我們的信念是，主要、首先——任何事你都無法提供絕對保證，但——<span class="hl-y">我們相信華為和寒武紀以及那些供應商，是致力於為解放軍與 PRC 軍事情報提供服務的；而像 H200 這樣其實已被 PRC 政府限制的產品，那種產品主要會引起商業企業的興趣，部分原因是 PLA 使用一顆可能有後門或——誰知道裡面有什麼？——的 H200 似乎不太明智，既然他們可以用華為。</span>所以我想我們考量了這點，然後再看——顯然，你會檢視你對客戶的了解。他們有沒有顯示任何會是受禁用戶的跡象？你把所有這些資訊都納入考量。然後，例如以 H200 來說，當你從政府拿到許可證時，你會認定那將主要用於商業用途。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，我們——只是為了讓它更具體一點，來談談一些客戶例子。你們有服務 <span class="hl-p">阿里雲（Alibaba Cloud）</span>，對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們——我得看確切脈絡，但<span class="hl-p">阿里巴巴（Alibaba）</span>是 H200 和 H20 的被許可方之一，也是先前產品的客戶。所以，是的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在這過程中，你們如何評估——像是，當你們最終出貨那些晶片時，您是否完全掌握他們服務哪些政府客戶，以及那些政府客戶是否會使用你們的晶片？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不知道我們是否知道透過阿里雲，我們的任何產品會被任何政府實體使用。阿里雲當然非常龐大，例如，我想 Intel 是阿里雲第一大 CPU 供應商，包括 AI。所以他們——他們在加州有資料中心，在維吉尼亞州有資料中心。所以他們分布得非常廣。我想我們在與阿里巴巴往來時的評估方式是，阿里巴巴，你知道，明白無論是用 Intel、Nvidia、AMD 還是誰的產品，都必須用於獲授權且合法的用途。如果我們從他們那裡聽說或有任何跡象顯示他們在做別的事，我們就不會與他們合作。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 不過，我想，您是否知道阿里巴巴被列入了<span class="hl-g">五角大廈的 1260H 中國軍事企業清單</span>？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-c">那大概是在 '26 年五月左右？</span>對嗎？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是的。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的，我想那是在——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 大約那個時候。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。是的。我知道那件事，也知道它對一些顧問公司和遊說公司的影響，因為它——我相信它限制了承包商與美國政府或其部分機構合作的能力。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那麼那份清單——我知道中國政府阻止你們賣給阿里巴巴——但單憑那份清單，是否會讓您說，不，我們不再賣給阿里巴巴了？</p>
+<p class="block-card block-a"> <span class="qa-a">答</span> <span class="hl-y">單憑它本身不會，考量到阿里巴巴的規模與範疇，就像我不認為它會讓 Intel 停止賣 CPU 一樣。</span>我想肯定會讓我們停手的，是像華為那樣的實體清單，華為實體清單加上<span class="hl-g">外國直接產品規則（Foreign Direct Product Rule）</span>——是在，我想，2015 年嗎？對嗎？我想那——不是。比那晚。但那個華為實體清單，就是你會視為真正促使你說「這些人真的出局了」的催化劑，尤其是考量到阿里巴巴的體量。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以我想我聽到的您說的意思是，您需要某種法律訊號告訴您法律規定不能賣給這個客戶？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我想我們需要一個訊號——或者我希望有一個訊號，理想上是來自美國政府的訊號，一個清楚的訊號表示它希望——美國政府希望美國產業界——Intel、AMD、Broadcom、Qualcomm——與阿里巴巴完全不要有任何往來。</span>因為他們太大了，自己做那種事會產生潛在反彈，可能會干擾美國政府與 PRC 談判正在做的任何事。我們盡量不制定外交政策。外交政策是由美國政府制定的。我們想遵循它。如果我們自己針對那樣一個實體，基本上宣告他們在我們自製的實體清單上——那麼大、那麼重要——那可能會引發一些後果。所以我認為我們會想確定政府支持我們這麼做。</p>
+<p class="block-card block-plain"> <span class="stage-dir">[下午 12:29]</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 主席.</span> 順著這一點補充。您能不能想到一個例子，Nvidia 曾明確因為美國國家安全風險——超出法律禁令之外——而拒絕一筆在商業上有利的交易？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我們有過許多場合，有公司表達興趣想與我們合作軍事相關專案——可能是無人機或別的什麼——而我們不做。我們把他們推開。</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您指的是外國公司？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 正確。正確。不是美國。美國的話，我們會全方位支持美國。但我們有過好幾次場合說我們不——我們不做那樣的事。我們盡量低調一點，因為拒絕別人可能會得罪人，但我們做過好幾次。在我看來，這大致有兩個要素。一個是國家安全層面，另一個是，回到前面的問題，我們就是——我們就是不想做那樣的事。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 這又讓我回到 Megaspeed。你們把他們放進內部封鎖名單，而且沒有——他們不在實體清單上。但顯然您有疑慮，而且從未把他們從名單上拿下來。他們做錯什麼了嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道。我不知道他們有沒有做錯什麼。但事情還沒到讓我覺得可以、還沒演變到我會建議把他們從封鎖名單拿掉的程度。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 黃仁勳（Jensen Huang）同意那樣做嗎，還是他有阻力？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">他完全沒有阻力。我告訴他我們應該這麼做，他就接受了。</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。謝謝您。他下面有個問題。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 喔，不。抱歉。我只是要翻到我正要接著讀的那個章節。</p>
+<p class="block-card block-plain"> <span class="stage-dir">由 [法律顧問] 先生訊問：</span></p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以我想請您留意一場特定的會議。您記不記得在 <span class="hl-c">2025 年 10 月</span>前後曾與特別委員會開過會？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我肯定有過。我只是試著定位那是哪一次。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 是的。不，那是——如果這能幫您喚起記憶的話，那是在您先前討論過的、關於 Megaspeed 的<span class="hl-c">《紐約時報》報導即將刊出</span>前後。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 好。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您與委員會幕僚開會，算是討論那篇報導。這有印象嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 好。報導即將刊出，我與委員會幕僚見面並跟他們談了這件事？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 好。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。這有幫您喚起記憶嗎，還是——您只是在重複我說的話？我有個模糊的印象，政府事務團隊覺得我們應該給他們事前提醒，因為他們會看到那篇報導，所以我猜我們打了電話給他們。我想不是當面會議。然後就告訴他們我們對 Megaspeed 和那篇報導的了解。這是十月。這是我們還沒完成檢查、但正在進行中的時候。我當時的了解是，這家公司立志成為東南亞的 CoreWeave，這位女士，<span class="hl-p">Alice Huang</span>，算是——她自稱執行長，但好幾個人告訴我，她其實比較像是做業務開發（business development）的人，不是技術背景。我想大概就是這樣。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，這——這是否能幫您喚起記憶，您曾向幕僚表示你們做過實地查訪，一切看起來都沒問題，基本上您沒看到 Megaspeed 有任何問題？</p>
+<p class="block-card block-a"> <span class="qa-a">答</span> 我得看確切日期和實地查訪的確切日期，但如果——我跟他們說的關於實地查訪的事，應該就是我們當時所知道的一切。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 幕僚當時留下的筆記顯示，曾有大意是 Nvidia 不認為他們在轉運、但表示會後續追蹤的陳述。聽起來對嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想當時是對的。是的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 但我想——您也說過他們在這個時間點前後、或 potentially 在 2025 年 6 月被放進一個「禁止封鎖／不封鎖（do not block）」名單——（口誤：do not block list / block list）。所以我想試著把那句話跟他們可能被封鎖這件事兜在一起。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，在《時報》報導時甚至到今天，我都沒有任何證據顯示他們有轉運。我們所有的查核、裝運後查核都顯示東西基本上都在它們該在的地方。我確實因為馬來西亞那次查訪把他們列入暫停或封鎖。馬來西亞只是幾個據點之一。我們查的其他據點看起來都很好。對我來說，他們只從一個地方轉運而不在其他地方轉運，這說不通。但無論如何，我想把它完成並往下推進，把他們列入封鎖是讓我們處於那個位置的好方法，但——</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，Alice Huang 這個名字在那次訪談中出現了。我想，您認為為什麼會向委員會幕僚提到這位特定的高管？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 喔，因為她在報導裡。我想那篇報導是 '25 年十月的報導。如果你回頭去看，裡面有照片，也有對她和 Megaspeed 的描述。我想如果你讀那篇文章，你會看到他們試圖把她當焦點。所以那就是我會提到她，並說出我稍早說的話的原因——她 apparently 對外自稱執行長。我們聽說的，她比較像是掛名光鮮的業務開發人員。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，這種凸顯 Alice Huang 的做法，是否觸發了對她可能擁有的其他公司、對東南亞其他空殼公司關聯的進一步盡職調查？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我當時不認為 Alice Huang 除了是一位做過一份工作、後來不再做那份工作的業務開發女士之外還有別的身分。據我所知她已經離開 Megaspeed 了。她身上沒有什麼讓我覺得她會是其他公司的幕後主腦，所以我們沒有——我們沒有去搜尋其他 Alice Huang 旗下的實體。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 主席.</span> 所以她不是執行長。她比較像是做業務開發的人？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 她自稱執行長。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 但您知不知道誰是執行長？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我以為董事長，<span class="hl-p">James Tan</span>，就是他們告訴我負責營運的人，然後他有一位營運長。我們一度看過組織圖，但我認為 James 就是相當於，比方說，你知道，CoreWeave 的 Mike 那樣的人。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> <span class="hl-p">Kang Wei</span> 這個名字有沒有出現在您的——</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我想沒有。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您聽過這個名字嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">那是 Alice Huang 的丈夫嗎？我看過報導——</span></p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 報導是這麼說的。好。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的。好。沒有，我從未——</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您見過他嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 沒有。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 您知不知道 Nvidia 有人見過他？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道。沒有人——我沒有理由相信那發生過，但我不能否定。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好。</p>
+<p class="block-card block-spk"> <span class="speaker">[法律顧問] 先生.</span> 謝謝。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想回到我們稍早談到的事。您說我們推掉了某些專案，算是軍事專案。您記得嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯哼。記得。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想確保我沒記錯。有一家引起我注意的 Nvidia 客戶——您知不知道你們有一家客戶叫 <span class="hl-p">Unitree（宇樹）</span>？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我聽過這個名字，但我不知道它是做什麼的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 想想四足機器狗、人形機器人。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 好。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Nvidia 銷售 <span class="hl-g">Jetson</span> 系列產品。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 好。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 有印象嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，Jetson 我當然知道。Jetson 就是我所指的其中一種產品，因為 Jetson 在世界各地都有使用，人們有時確實想把它用於軍事用途。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 嗯哼。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 四足機器狗；我在網路上看過相關文章和資料。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是否知道特別委員會其實在 <span class="hl-c">2025 年 5 月</span>寄了一封信，凸顯 <span class="hl-p">Unitree 與解放軍之間的關聯</span>？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 寄給我們的信嗎？</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 不是寄給你們的信。抱歉。這是寄給五角大廈，以及商務部和聯邦通訊委員會（FCC）的信。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不知道那件事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是否知道 Unitree 與中國軍方的關聯？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我想不知道。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 已有相當——相當多報導指出 Unitree 將其通用型機器人用於中國軍事演習以及與解放軍合作。您看過那些報導嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我沒看過，但我會去看。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 所以如果那樣的事引起您的注意，您會怎麼處理？但我們假設，你知道，那些您大概在電視等地方看過的小四足機器人——您知道我說的是什麼嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 那個——我想我們得看那機器人做什麼。如果是軍用機器人，我們不會——我們不該——我們不會想賣那個給他們。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想也是。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 有畫面或討論說基本上在上面綁一把突擊步槍，然後由遠端操作員同時操作突擊武器和機器狗，但它是一台通用型機器狗。是的。這就牽涉到 Toyota 把皮卡車賣到中東、結果被改裝成武裝改裝車給 ISA——ISIS 用的兩難。那你要怎麼處理？我想這是一個——我們現在會想檢視並說，好吧。這裡的平衡點是什麼？我的意思是，你希望 Toyota 能在世界各地賣他們的皮卡車。不能只因為一些 ISIS 的人在車斗裝了機槍，就說他們不該再賣。所以這個問題套用到這些機器人上，你就會說，嗯，我們該停止銷售嗎？我不知道這些機器人的有益市場有多大。有很多事我想你會想考量，但我們應該去檢視，而且我們會。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，您在檢視時權衡的因素是什麼？我知道您提到了市場規模之類的。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不會說只是市場規模。這其實不是為了錢。如果你談的是軍事類型的事。我會說有益的用途是什麼。我不想讓——天秤有兩端。哎呀。抱歉。天秤有兩端。一端是負面風險，一端是有益用途。你要確保自己不只是看可能發生的壞事，也要把天秤另一端納入考量。我那句話就只是那個意思。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想，當我們談論有益用途與負面風險時，您能不能舉些例子？然後我的時間就到了。</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 嗯，我的意思是，一隻小機器狗可以用於各種配送。可以用於搜救。可以用作陪伴。可以——機器狗有很多有益用途。在它背上綁一把機槍是我沒想過的用途，所以我認為我們會想把這些都納入考量，然後也跟美國——跟美國國安圈談談，問你們對此的看法，建立那樣的溝通管道與夥伴關係。我想這就是我們未來透過董事會新設的國家安全與出口管制董事會委員會，以及我們新的 GINS 團隊，會多做許多的事。我想往前走有很多機會可以做些真正正面的事。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 太好了。謝謝您。</p>
+<p class="block-card block-spk"><span class="speaker">[法律顧問] 先生.</span> 我們可以脫離紀錄。</p>
+</section>
+
+<!-- SECTION 6: ROUND 2 MINORITY (PAGES 87-112) -->
+<section id="sec-r2-min">
+<h3 class="sec-title">06. 第二輪質詢（少數黨）：白宮信函、H200 條款與華為/浪潮關聯</h3>
+<p class="block-card block-spk"> <span class="speaker">[幕僚] 先生.</span> 我們回到紀錄上。少數黨第二小時開始。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 謝謝您，長官。Teter 先生，我們回到這裡，我希望您能給我們直截了當的答案。我先問您一些背景問題。我們剛剛聽說，貴方律師在剛才的休會期間，提供了白宮那份與行政特權有關的信函。我想先請教，這封信是什麼時候寄出的？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道。我沒有看過那封信。我是在幾分鐘前才第一次聽說有這封信。我得——我的律師，Jeffress 女士，可以告訴您那封信是什麼時候寄出的。</p>
+<p class="block-card block-spk"><span class="speaker">Jeffress 女士.</span> <span class="hl-c">是在昨天下午寄出的。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 昨天下午，所以是在 <span class="hl-c">2026 年 12 月 1 日</span>。</p>
+<p class="block-card block-spk"><span class="speaker">Jeffress 女士.</span> 是的。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 是誰代表白宮寄出這封信的？</p>
+<p class="block-card block-spk"><span class="speaker">Jeffress 女士.</span> 來自<span class="hl-g">白宮法律顧問辦公室（White House Counsel's Office）</span>的一位律師。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那您——我想問 Teter 先生。您剛才說您沒有看過那封信。您知道信中寫了什麼嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我知道的，就是我律師告訴我的，大意是行政特權在這種情況下不一定適用，但白宮不放棄任何行政特權。大概就是這樣。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。那您知不知道白宮為什麼會在您與委員會訪談前一天，突然寄出這封信給您的律師？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我不知道。您得去問白宮法律顧問辦公室。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好的。我想轉向您今天稍早提到的另一個議題。您說 Nvidia 現在正停止向中國銷售 <span class="hl-g">H200</span>，並要求非美國雲端供應商進行晶片追蹤。您能告訴我們是誰做的這項決定以及何時做的？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 嗯，我先稍微更正一下。我們並沒有說我們停止銷售。我不知道是不是我們——我不知道我們是否曾宣布停止銷售，但我想您是指目前的情況。目前的情況是，我們並沒有向中國出貨 H200。而要求非美國雲端供應商進行晶片追蹤這件事，我想那是在 <span class="hl-c">2025 年</span>——抱歉，是 <span class="hl-c">2026 年</span>初、春天左右推出的，當時我們推出 <span class="hl-g">Fleet Intelligence</span>，我們想讓非美國雲端供應商——特別是那些想取得最新、最好產品的，比如 Blackwell——使用 Fleet Intelligence，這樣我們就能更清楚掌握晶片在哪裡，並向 BIS 提供安心感。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 是誰做的這項決定？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 至於 Fleet Intelligence？那是由我們的業務與工程團隊共同推動，並獲得 Jensen 與管理層的支持。至於目前沒有向中國出貨 H200，那是因為我們仍在等待、或面臨各種障礙與批准程序，包括中國方面的態度以及美國方面的許可證狀況。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 好。您剛才在上一輪提到，黃先生在 <span class="hl-c">2025 年 12 月</span>決定尋求政府批准，以便向中國銷售 H200，好與華為競爭。是否正確？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的，沒錯。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 您在那個決定中扮演什麼角色？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我是法律顧問。我們討論了法規、合規條件以及這在政策與許可層面意味著什麼。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 黃先生與白宮或商務部就 H200 進行討論時，您有參與嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 有時有，有時沒有。例如，<span class="hl-y">2025 年 12 月那場白宮會議，我就在場。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 您能告訴我們那場 2025 年 12 月白宮會議上發生了什麼事嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">當時總統在場，Jensen 在場，我也在場。我想還有其他人，可能是幕僚或商務部的人，但我不確定。核心討論是關於 H200 出口到中國的條件，以及總統提出的一些想法與要求。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 那些條件是什麼？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我記得討論到部分銷售收入或抽成（take / cut）的概念，以及安全或許可審查條件。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 抽成是多少？您記得嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我記得談到 25% 的數字，但細節和最終法規文字我得回去查核。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 您認為這樣的安排合法嗎？或您有提供過法律意見嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 在特權問題上我得小心。但就一般而言，我們在法規與合規架構內運作，確保我們遵守美國法律。</p>
+<p class="stage-dir block-card block-stage">由 [少數黨法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，接著 Meeks 首席議員的問題，在 2025 年 12 月那場會議之後，是否曾有關於將 H200 銷售與某種財務安排或分潤掛鉤的書面文件或電子郵件往來？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 商務部後來發布了相關的法規或許可條件，具體細節我得回去確認。我不記得我個人有起草或收到任何非公開的交易協議。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 除了 2025 年 12 月那場會議之外，您是否曾與白宮或商務部官員討論過 H200 或其他晶片的出口管制條件？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 有過。作為總法律顧問，當法規或許可條件被討論或修訂時，我會參與內部評估，有時也會與政府官員或外部律師溝通，以釐清合規要求。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我們想轉向另一個話題。您先前提到您對 <span class="hl-p">Megaspeed</span> 與 <span class="hl-p">Alice Huang</span> 的情況有所了解。在 2025 年 10 月《紐約時報》報導之前，您是否知道 Megaspeed 或 Alice Huang 與中國國有企業或受制裁實體有任何關聯？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">我當時不知道。</span>就像我稍早說的，我是在 2025 年春天或夏天，透過 Raymond Teh 的聯繫才第一次聽說 Alice Huang 遭到新加坡政府訊問的事。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是否知道 <span class="hl-p">7Roads</span> 或 <span class="hl-p">Swiftdata</span> 在 2025 年 10 月之前與 Megaspeed 的股權或營運關聯？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我當時不知道。那些細節我是在媒體報導或後續審查中才看到的。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 當您在 2025 年春天得知 Alice Huang 遭到訊問後，您與 <span class="hl-p">Kessler 次長</span>通話時，Kessler 次長對這件事有什麼反應？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我記得他當時表示對這件事沒有太多掌握或並不清楚詳情，我也向他說明我們所知道的有限情況，並表示若 BIS 需要任何資訊，我們可以配合。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在那之後，Nvidia 是否有對 Megaspeed 或其他東南亞雲端客戶進行更廣泛的合規檢討？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 是的。隨著我們推動 NCP 生態系並面對外界對轉運的關注，我們強化了盡職調查與查核做法，包括要求更明確的資訊以及推動像 <span class="hl-g">Fleet Intelligence</span> 這樣的工具。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我想問一個關於 <span class="hl-p">華為（Huawei）</span>與 <span class="hl-p">浪潮（Inspur）</span>等中國企業的問題。在您的任期內，Nvidia 是否曾發現有客戶試圖透過第三國或白手套將受管制晶片轉交給華為或浪潮？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 只要我們在審查、查核或外界通報中發現任何疑似轉運或規避管制的跡象，我們就會調查並採取封鎖或拒絕出貨等措施。至於具體個案與歷史紀錄，我得回去向全球貿易合規團隊查核。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 當您發現這類疑似轉運或規避行為時，Nvidia 的標準程序是什麼？是否會向 BIS 主動揭露（voluntary self-disclosure）？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 如果涉及潛在違規或我們認為有必要向 BIS 報告的事項，我們會與外部法律顧問及全球貿易合規團隊評估，並依規定向 BIS 通報或提交自願揭露。我們與 BIS 保持密切溝通。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 最後，Teter 先生，您認為目前的出口管制法規在執行上最大的挑戰是什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">最大的挑戰之一是法規的複雜性與頻繁變動，以及全球供應鏈與多層次經銷/雲端架構的透明性。</span>我們並不是直接把每一顆晶片交到最終使用者手上，中間有 OEM、ODM、系統整合商與雲端服務商。因此，建立清楚的規則、可執行的查核機制，並讓合規要求在整個生態系中一致落實，是非常關鍵的。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 謝謝您，Teter 先生。我們的第二小時時間到了，我們休息一下。</p>
+<p class="stage-dir block-card block-stage">[休會。]</p>
+</section>
+<!-- SECTION 7: ROUND 3 MAJORITY (PAGES 113-138) -->
+<section id="sec-r3-maj">
+<h3 class="sec-title">07. 第三輪質詢（多數黨）：Megaspeed 實地查核、黃仁勳關係與供應鏈</h3>
+<p class="block-card block-spk"> <span class="speaker">[幕僚] 先生.</span> 我們回到紀錄上。第三輪多數黨一小時開始。</p>
+<p class="stage-dir block-card block-stage">由 [多數黨法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，我們回到您在第一輪提到的 <span class="hl-p">Megaspeed</span> 裝運後查核。您說 Nvidia 派人去了馬來西亞與其他據點進行查核。那是誰派去的？是內部員工還是第三方？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我不確定確切是誰帶隊，但應該是來自業務、支援或工程／現場營運相關團隊的人員，也可能是當地有能力協助的人。我得回去確認確切名單與職稱。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 那些人員在現場具體做了什麼查核？是掃描序號、清點機櫃，還是只看外觀？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 據我了解，他們會核對設備型號、數量與部署狀態，看看系統是否已經架設、通電運作，或是仍在包裝中，並記錄照片與清單。至於是否逐一掃描每一顆晶片序號，我不確定細節，但他們會做比對。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您說在馬來西亞那次，他們被告知馬來西亞政府正在檢查，所以不能開箱或深入檢查。這是否讓您懷疑 Megaspeed 是在用「政府檢查」當藉口拖延或掩飾？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我當時不知道那是不是藉口，但對我來說，只要沒有拿到我們想要的查核權限，無論理由是什麼，都不足以讓我安心。所以我才說先封鎖他們。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 後來馬來西亞政府給了證明，之後 Nvidia 團隊有再回去檢查嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我記得我們後來有取得查核權限並進行了檢查，結果顯示多數設備都在那裡且正常運作。但如我先前所說，我們並沒有因此解除對他們的封鎖。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我想請教一個很務實的問題。您在公司待了將近十年，與 <span class="hl-p">Jensen Huang</span> 共事這麼久。直到最近媒體報導之前，您真的完全不知道他與 <span class="hl-p">Alice Huang</span> 之間有超越一般商業往來的私人關係嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">真的不知道。我是在《金融時報》那篇報導前後才得知的。</span></p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 您聽到這個消息時的第一反應是什麼？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 我感到震驚與意外。我們立刻與董事會溝通，董事會也非常迅速地決定聘請外部律師事務所進行獨立調查，也就是 <span class="hl-g">Wachtell</span>。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 董事會交給 Wachtell 的調查範圍是什麼？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 具體授權範圍是由董事會決定的，但核心是要全面檢視相關事實、關係背景，以及是否有任何公司治理、合規、利益衝突或國家安全風險需要釐清與處理。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在您得知 Alice Huang 遭到新加坡訊問時，Jensen 是否有向您提到他與她私下很熟，或是特別關心她的安危？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我記得當時大家的焦點是她遭到當地主管機關訊問、這件事對 Megaspeed 與 Nvidia 意味著什麼，以及是否涉及出口管制或轉運問題。他當時並沒有向我透露私人關係的細節。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我們再談談供應鏈與製造。Nvidia 的晶片大多在<span class="hl-p">台灣（例如台積電 TSMC）</span>製造，伺服器系統則由 <span class="hl-p">ODM / OEM</span> 組裝。當一顆晶片從晶圓廠出來，到進入資料中心機櫃，這中間有多少道手？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 這取決於產品形式。如果是晶圓或裸晶，會經過封裝測試、做成模組或加速卡，再交給 OEM／ODM 組裝成伺服器或機櫃系統，接著出貨給客戶或雲端服務商，有時還涉及經銷商或系統整合商。所以確實是多層次的供應鏈。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在這麼多道手的情況下，您認為目前靠合約條款、客戶聲明書與裝運後抽查，足以防止高階 GPU 流向受管制國家或軍事最終用戶嗎？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">那些是重要的防線，但確實有其侷限性。</span>因此我們才推動像 <span class="hl-g">Fleet Intelligence</span> 這樣的技術方案，並與 <span class="hl-g">BIS</span> 以及合作夥伴溝通，希望能建立更可靠、可驗證且不影響正常商業安全的機制。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您是否曾向 BIS 或白宮建議，在沒有足夠追蹤或驗證機制前，應該限制某些高階晶片出口到特定地區？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們與政府部門的溝通，主要是說明技術現況、商業影響與合規可行性；最終的出口管制政策與許可決定權在美國政府，不在 Nvidia。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 謝謝。Teter 先生，我想再確認一點，您說 <span class="hl-c">2023 年第 1 到第 4 季</span>的營收或規模，您說會去查核申報文件與 Megaspeed 相關的營收估算，對嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 是的，我會請財務團隊協助確認公開申報資料與相關數據。</p>
+<p class="block-card block-spk"><span class="speaker">Moolenaar 先生.</span> 好的。我們第三輪多數黨時間到此告一段落，謝謝您。</p>
+<p class="stage-dir block-card block-stage">[休會。]</p>
+</section>
+<!-- SECTION 8: ROUND 3 MINORITY (PAGES 139-164) -->
+<section id="sec-r3-min">
+<h3 class="sec-title">08. 第三輪質詢（少數黨）：黃仁勳復職、白宮宴會廳捐款與 H20/H200 抽成爭議</h3>
+<p class="block-card block-spk"> <span class="speaker">[幕僚] 先生.</span> 我們回到紀錄上。第三輪少數黨一小時開始。</p>
+<p class="block-card block-spk"><span class="speaker">Khanna 先生.</span> 謝謝您，Teter 先生，感謝您今天花時間接受質詢。我想就幾個具體事項向您請教。第一，關於媒體報導 <span class="hl-p">Jensen Huang</span> 在與 <span class="hl-p">Alice Huang</span> 相關事件後一度被停職或受到處分、隨後又復職的傳聞，您知情嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">據我所知，Jensen 並沒有被停職或免職，他一直擔任執行長，而董事會已聘請 Wachtell 進行獨立調查。</span></p>
+<p class="block-card block-spk"><span class="speaker">Khanna 先生.</span> 董事會是否有召開特別會議討論這件事？您有列席嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 董事會在得知相關報導後確實召開了會議討論並啟動獨立調查。至於我列席的部分，涉及董事會與法律顧問的溝通與特權範圍，我必須謹慎。</p>
+<p class="block-card block-spk"><span class="speaker">Khanna 先生.</span> 第二個問題，關於白宮相關活動或捐款——例如外界報導的白宮宴會廳翻修或相關捐款／贊助——您有參與或知情嗎？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">我對這件事沒有參與，也沒有特別掌握細節。</span>如果涉及公司捐款或贊助，通常會經過財務、法務或對外事務的適當審查程序，但我並不清楚您提到的具體項目。</p>
+<p class="block-card block-spk"><span class="speaker">Khanna 先生.</span> 第三個問題，回到稍早提到的 <span class="hl-g">H20</span> 與 <span class="hl-g">H200</span> 出口到中國，以及外界討論的「抽成（cut / revenue share）」安排。您身為總法律顧問，當初聽到這個想法時，有沒有從法律或合規角度提出疑問？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 在那場會議與後續討論中，我們關注的是法規如何界定、許可條件如何撰寫，以及公司如何合法合規地執行。任何涉及政府監管或許可條件的安排，都必須符合美國法律與相關法規。</p>
+<p class="stage-dir block-card block-stage">由 [少數黨法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，在 2025 年 12 月那場白宮會議之後，Nvidia 是否有收到任何書面指示、行政命令或商務部正式通知，說明 H200 許可審查將如何進行？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 商務部與 BIS 的許可審查與法規發布有其正式程序與公開或官方文件。具體哪些文件是在那之後發出的、確切日期與內容，我需要回去查核紀錄。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Nvidia 針對 H200 申請了多少出口許可證？目前核准或審理中的情況如何？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我沒有即時的許可證申請與審理統計數字。那些是由全球貿易合規團隊與負責業務的窗口在處理，我得回去向他們確認。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 在您看來，如果出口許可證的核發或條件與政治、外交或特定談判籌碼高度連動，對企業合規與法治確定性會產生什麼影響？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">企業最需要的是明確、穩定且可預期的法規與合規標準。</span>只要規則清楚，我們就能建立系統與流程去遵守；如果規則模糊或快速變動，合規團隊與客戶都會面臨更高的不確定性。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您先前提到您與 <span class="hl-p">Lutnick 部長</span>有過幾次通話或見面。那些交流主要是在談什麼？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 主要是圍繞商務與出口管制相關的政策、法規或公司營運情況。有時候是與 Jensen 一起，有時候是針對特定議題進行說明或溝通。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您與 <span class="hl-p">David Sacks</span> 交談時，主要討論哪些議題？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 主要是 AI 政策、產業競爭力與相關監管環境的看法。如我先前所說，次數不多，而且已經有一段時間沒聯繫了。</p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 謝謝您，Teter 先生。第三輪少數黨時間結束，我們休息一下。</p>
+<p class="stage-dir block-card block-stage">[休會。]</p>
+</section>
+<!-- SECTION 9: ROUND 4 MAJORITY (PAGES 165-190) -->
+<section id="sec-r4-maj">
+<h3 class="sec-title">09. 第四輪質詢（多數黨 30分鐘）：Mellanox 併購保密條款與 Alice Huang 企業網</h3>
+<p class="block-card block-spk"> <span class="speaker">[幕僚] 先生.</span> 我們回到紀錄上。從現在開始，每一輪改為 <span class="hl-c">30 分鐘</span>。現在是第四輪多數黨 30 分鐘開始。</p>
+<p class="stage-dir block-card block-stage">由 [多數黨法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，我們想談談 Nvidia 過去的併購經驗，特別是 <span class="hl-p">Mellanox</span> 併購案。在審查與核准過程中，是否曾涉及保密條款、國家安全承諾或與監管機構的協議？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 重大跨境併購通常會涉及各國反壟斷與國家安全審查，例如 <span class="hl-g">CFIUS</span> 或中國監管機關的核准。其中可能包含保密義務或特定承諾，具體條款與文件內容我需要查閱當時的併購與監管檔案。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 當監管機構提出保密要求或承諾時，Nvidia 如何確保公司內部高管與業務團隊嚴格遵守，不會在不知情或未經授權的情況下違反？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 法務團隊會針對具保密或限制性質的事項進行權限控管、提醒與指引，並在必要時建立隔離或合規查核機制。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 我想再問一次關於 <span class="hl-p">Alice Huang</span> 與 <span class="hl-p">Megaspeed</span> 及其關聯實體的網絡。媒體與調查報導提到她與多家公司、註冊地址或人員有所牽連。在今天之前，Nvidia 是否曾針對 Alice Huang 名下或她所關聯的企業網絡進行過系統性清查？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> <span class="hl-y">在今天之前，我們並沒有針對她個人名下或她所關聯的所有企業進行全面性的系統性清查。</span>我們主要針對客戶、合作夥伴與交易對象進行合規審查；而在得知相關報導與董事會啟動 <span class="hl-g">Wachtell</span> 獨立調查後，相關事實查核正在進行中。</p>
+<p class="block-card block-spk"><span class="speaker">Mast 主席.</span> 如果未來發現有其他實體與她或受管制對象有關，Nvidia 會怎麼做？</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 一旦確認有任何合規疑慮、轉運風險或違反出口管制的跡象，我們會立即採取封鎖、停止出貨、進一步調查，並在適當情況下通報主管機關。</p>
+<p class="stage-dir block-card block-stage">由 [法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我們先前談到 <span class="hl-p">Unitree</span> 與 <span class="hl-g">Jetson</span>。當外界指出某家外國企業的產品被用於軍事演訓或與軍方合作時，Nvidia 在評估是否繼續供貨時，會看哪些具體事實？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們會看該實體是否被列入美國政府的限制或實體清單、是否存在軍事最終用戶／軍事最終用途（MEU/MEU）風險、產品是否屬於受管制項目，以及該產品的實際用途與商業正當性。同時，我們也會評估如何在法規框架下平衡風險與商業行為。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 謝謝。第四輪多數黨 30 分鐘時間結束。</p>
+<p class="stage-dir block-card block-stage">[休會。]</p>
+</section>
+<!-- SECTION 10: ROUND 4 MINORITY (PAGES 191-215) -->
+<section id="sec-r4-min">
+<h3 class="sec-title">10. 第四輪質詢（少數黨 30分鐘）：H200 許可審查、Supermicro 案與北京行會面</h3>
+<p class="block-card block-spk"> <span class="speaker">[幕僚] 先生.</span> 我們回到紀錄上。第四輪少數黨 30 分鐘開始。</p>
+<p class="stage-dir block-card block-stage">由 [少數黨法律顧問] 先生訊問：</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> Teter 先生，回到 <span class="hl-g">H200</span> 的議題。當政府在討論或審查 H200 許可時，是否曾向 Nvidia 要求提供客戶清單、最終用途說明或額外的安全保證？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 在出口許可申請與審查過程中，主管機關本來就可能要求提供最終用戶、最終用途、交易細節或相關合規說明。具體針對 H200 哪些申請被要求了什麼補充資料，我需要回去向全球貿易合規團隊確認。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 我們也想請教關於伺服器合作夥伴或供應商的合規情況，例如 <span class="hl-p">Supermicro（美超微）</span>或類似的伺服器製造商。當媒體或主管機關對合作夥伴的出口合規提出質疑時，Nvidia 會如何因應？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> 我們會了解具體事實與合規疑慮，確認相關交易是否符合出口管制規定，並與合作夥伴及主管機關保持溝通。如果發現任何不合規或轉運風險，我們會採取相應的合規與業務措施。</p>
+<p class="block-card block-q"> <span class="qa-q">問</span> 您先前提到您自己大概 <span class="hl-c">6 年前</span>去過中國，並會帶備用機。那 <span class="hl-p">Jensen Huang</span> 或其他高管前往北京或其他中國城市進行商務或政府會面時，法務或安全團隊是否會提供行前簡報？</p>
+<p class="block-card block-a"><span class="qa-a">答</span> <span class="hl-y">安全與合規團隊會提供一般的旅遊安全與合規提醒，但高管行程與會面安排往往由業務或對外事務團隊協調，未必每一場都會經過我或法務部門事前審查。</span></p>
+<p class="block-card block-spk"><span class="speaker">Meeks 先生.</span> 謝謝您，Teter 先生。今天整場訪談下來，我們問了許多關於合規架構、Megaspeed、Alice Huang、H200 以及與政府互動的問題。我再次強調，我們希望在下一屆國會中持續追蹤事實與紀錄，確保國家安全與法律執行不受妥協。謝謝您今天的出席。</p>
+<p class="block-card block-spk"><span class="speaker">Teter 先生.</span> 謝謝您，首席議員，也謝謝兩位主席與各位委員、幕僚。</p>
+<p class="block-card block-spk"><span class="speaker">[幕僚] 先生.</span> 如果沒有更多問題，今天的逐字筆錄訪談即告結束。我們現在脫離紀錄。謝謝各位。</p>
+<p class="stage-dir block-card block-stage">[訪談結束。]</p>
+</section>
+<a class="back-to-top" href="#toc">↑ 回到目錄</a>
+</body></html>
+
